@@ -1,0 +1,1078 @@
+/* ============================================================
+   FX Directory — page styles
+   ============================================================
+   EVERY rule in this file MUST be scoped under `.fxdir-root`
+   (the wrapper around the page body in FxDirectory.tsx).
+
+   We do this because the page imports a brutalist design system
+   whose tokens (--brand-green, --gray-*, --radius-*) collide with
+   the site's global tokens in client/src/index.css.
+
+   DO NOT add any rule that targets `html`, `body`, `*`, or any
+   bare element (h1/h2/p/code/button/a). DO NOT define any
+   custom property on `:root`. Both leak globally. Scope to
+   `.fxdir-root` and let the rest of the site keep its own
+   tokens, fonts, and typography defaults.
+
+   Previous lesson (PR #87 hotfix → PR #88): a mechanical
+   selector-scoping pass missed `html,body { ... }` and a bunch
+   of bare element selectors, which corrupted the entire site's
+   green colour, body padding, and (worst) introduced an
+   unscoped `.fx-btn:hover { transform: translate(-2px,-2px) }`
+   that interfered with the global floating-pill nav hover.
+   This file is written by hand to make sure that does not
+   happen again.
+   ============================================================ */
+
+/* ============================================================
+   1. TOKENS — scoped to .fxdir-root
+   ============================================================
+   Same values as the design handoff at /Users/josh/Desktop/stablecoin
+   directory.zip (src/tokens.css), but contained inside .fxdir-root
+   so they never override the site's --brand-green (#00FF00) etc.
+   Inter font is already loaded sitewide via index.css.
+   ============================================================ */
+.fxdir-root {
+  /* Brand */
+  --brand-green:        #00D26A;
+  --brand-black:        #000000;
+  --brand-white:        #FFFFFF;
+
+  /* Neutral */
+  --gray-50:  #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+  --black-05: rgba(0, 0, 0, 0.05);
+  --black-10: rgba(0, 0, 0, 0.10);
+  --black-40: rgba(0, 0, 0, 0.40);
+
+  /* Semantic */
+  --danger:        #ef4444;
+  --danger-strong: #dc2626;
+
+  /* fg / bg */
+  --fg-1: var(--gray-900);
+  --fg-2: var(--gray-700);
+  --fg-3: var(--gray-500);
+  --fg-4: var(--black-40);
+  --bg-1: var(--brand-white);
+  --bg-2: var(--gray-50);
+  --bg-3: var(--gray-100);
+
+  /* Shadows — brutalist */
+  --shadow-brutalist:    8px 8px 0 0 rgba(0, 0, 0, 1);
+  --shadow-brutalist-md: 6px 6px 0 0 rgba(0, 0, 0, 1);
+  --shadow-brutalist-sm: 4px 4px 0 0 rgba(0, 0, 0, 1);
+
+  /* The .fxdir-root wrapper itself — set page bg + text */
+  background: var(--bg-1);
+  color: var(--fg-1);
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reset only inside fxdir-root — no margin on h-tags & p we render */
+.fxdir-root h1,
+.fxdir-root h2,
+.fxdir-root h3,
+.fxdir-root h4,
+.fxdir-root p {
+  margin: 0;
+  text-wrap: pretty;
+}
+.fxdir-root * { box-sizing: border-box; }
+.fxdir-root button { font-family: inherit; }
+.fxdir-root a { color: inherit; }
+
+/* ============================================================
+   2. HERO
+   ============================================================ */
+.fxdir-root .hero {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 48px 32px 28px;
+}
+.fxdir-root .hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border: 1px solid var(--brand-black);
+  border-radius: 9999px;
+  background: var(--bg-1);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+.fxdir-root .hero-pill .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brand-green);
+  animation: fxdir-pulse 2s ease-in-out infinite;
+}
+.fxdir-root .hero h1 {
+  font-size: clamp(40px, 6vw, 72px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  margin: 0 0 18px;
+  color: var(--fg-1);
+}
+.fxdir-root .hero h1 .green { color: var(--brand-green); }
+.fxdir-root .hero .lede {
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--gray-600);
+  max-width: 680px;
+}
+.fxdir-root .hero .lede strong {
+  color: var(--brand-black);
+  font-weight: 600;
+}
+.fxdir-root .hero-stats {
+  display: flex;
+  gap: 36px;
+  margin-top: 26px;
+  flex-wrap: wrap;
+}
+.fxdir-root .hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.fxdir-root .hero-stat .num {
+  font-size: 28px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+.fxdir-root .hero-stat .lbl {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+/* "Add your company" CTA — brutalist black pill, sits under the hero-stats */
+.fxdir-root .hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding: 10px 18px;
+  background: var(--brand-black);
+  color: var(--brand-white);
+  border: 1px solid var(--brand-black);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+.fxdir-root .hero-cta:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0 0 var(--brand-green);
+}
+.fxdir-root .hero-cta svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* ============================================================
+   3. TOOLBAR — search + section chips
+   ============================================================ */
+.fxdir-root .toolbar {
+  position: sticky;
+  top: 53px;
+  z-index: 30;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(6px);
+  border-top: 1px solid var(--brand-black);
+  border-bottom: 1px solid var(--brand-black);
+}
+.fxdir-root .toolbar-inner {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 10px 32px;
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+}
+.fxdir-root .search { position: relative; }
+.fxdir-root .search input {
+  width: 100%;
+  height: 38px;
+  padding: 0 12px 0 36px;
+  border: 1px solid var(--brand-black);
+  border-radius: 0;
+  background: var(--bg-1);
+  font-size: 13px;
+  font-family: inherit;
+  outline: none;
+  color: var(--fg-1);
+}
+.fxdir-root .search input:focus {
+  box-shadow: 3px 3px 0 0 var(--brand-black);
+  transform: translate(-1px, -1px);
+}
+.fxdir-root .search > svg {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+  color: var(--fg-3);
+}
+.fxdir-root .search .clear-x {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px;
+  height: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gray-100);
+  border: 0;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  color: var(--fg-1);
+}
+.fxdir-root .chips {
+  display: flex;
+  gap: 6px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  min-width: 0;
+  -webkit-mask-image: linear-gradient(to right, black 0, black calc(100% - 24px), transparent 100%);
+          mask-image: linear-gradient(to right, black 0, black calc(100% - 24px), transparent 100%);
+}
+.fxdir-root .chips::-webkit-scrollbar { height: 0; }
+.fxdir-root .chip {
+  flex-shrink: 0;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 7px 10px;
+  border: 1px solid var(--brand-black);
+  background: var(--bg-1);
+  color: var(--brand-black);
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.fxdir-root .chip .swatch {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+}
+.fxdir-root .chip .n {
+  font-size: 10px;
+  opacity: 0.55;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.fxdir-root .chip:hover:not(.active) {
+  background: var(--brand-black);
+  color: var(--brand-white);
+}
+.fxdir-root .chip.active {
+  background: var(--brand-black);
+  color: var(--brand-white);
+}
+.fxdir-root .chip.active .swatch {
+  outline: 1.5px solid var(--brand-white);
+  outline-offset: 1px;
+}
+.fxdir-root .chip.active .n {
+  opacity: 0.7;
+  color: var(--brand-white);
+}
+
+/* ============================================================
+   4. STACK MAP — desktop hierarchy
+   ============================================================ */
+.fxdir-root .stack-map {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 28px 32px 60px;
+}
+.fxdir-root .group { margin-bottom: 48px; }
+.fxdir-root .group-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 20px;
+  align-items: end;
+  padding-bottom: 16px;
+  border-bottom: 3px solid var(--brand-black);
+  margin-bottom: 24px;
+}
+.fxdir-root .group-num {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+  margin-bottom: 4px;
+  grid-column: 1;
+}
+.fxdir-root .group-title {
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--gray-700);
+  max-width: 720px;
+  grid-column: 1;
+}
+.fxdir-root .group-meta {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  align-self: end;
+  white-space: nowrap;
+}
+.fxdir-root .group-meta .num,
+.fxdir-root .group-meta {
+  font-size: 34px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  color: var(--brand-black);
+}
+.fxdir-root .group-meta .lbl {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+}
+.fxdir-root .group-meta .match-pill {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  background: var(--brand-green);
+  color: var(--brand-black);
+  margin-left: 8px;
+}
+.fxdir-root .group-body {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* ---- Section ---- */
+.fxdir-root .section-block { width: 100%; }
+.fxdir-root .section-block-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0 8px 12px;
+  margin-bottom: 12px;
+  border-left: 4px solid var(--brand-black);
+  border-bottom: 1px solid var(--brand-black);
+}
+.fxdir-root .section-block-name {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--brand-black);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+.fxdir-root .section-block-name .swatch {
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+}
+.fxdir-root .section-block-count {
+  font-size: 12px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+  color: var(--gray-500);
+}
+.fxdir-root .category-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ---- Category ---- */
+.fxdir-root .category-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.fxdir-root .category-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.fxdir-root .category-name {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gray-700);
+  white-space: nowrap;
+}
+.fxdir-root .category-line {
+  flex: 1;
+  height: 1px;
+  background: var(--gray-200);
+}
+.fxdir-root .category-count {
+  font-size: 10px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--gray-400);
+}
+
+/* ---- Tile grid — auto-fits as many columns as room allows ---- */
+.fxdir-root .tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+  gap: 6px;
+  justify-items: stretch;
+}
+
+/* ---- Tile ---- */
+.fxdir-root .tile {
+  border: 1px solid var(--brand-black);
+  background: var(--bg-1);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+  min-width: 0;
+  position: relative;
+}
+.fxdir-root .tile:hover {
+  box-shadow: var(--shadow-brutalist-sm);
+  transform: translate(-2px, -2px);
+  z-index: 5;
+}
+.fxdir-root .tile.selected {
+  box-shadow: var(--shadow-brutalist-sm);
+  transform: translate(-2px, -2px);
+  border-width: 2px;
+}
+.fxdir-root .tile.match-strong { border: 2px solid var(--brand-green); }
+.fxdir-root .tile.dim { opacity: 0.18; pointer-events: none; }
+
+.fxdir-root .tile-logo {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-1);
+  overflow: hidden;
+}
+.fxdir-root .tile-logo img {
+  width: 60%;
+  height: 60%;
+  object-fit: contain;
+  display: block;
+}
+.fxdir-root .tile-logo .initials {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--brand-black);
+  letter-spacing: -0.02em;
+}
+.fxdir-root .tile-name {
+  font-size: 9.5px;
+  font-weight: 600;
+  text-align: center;
+  padding: 4px 4px 5px;
+  border-top: 1px solid var(--gray-200);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.1;
+  color: var(--gray-800);
+}
+.fxdir-root .tile.selected .tile-name {
+  background: var(--brand-green);
+  color: var(--brand-black);
+  border-top-color: var(--brand-black);
+}
+
+/* ============================================================
+   5. EMPTY STATE
+   ============================================================ */
+.fxdir-root .empty {
+  padding: 80px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--fg-3);
+}
+.fxdir-root .empty .big {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--fg-1);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+.fxdir-root .empty .sm { font-size: 13px; }
+
+/* ============================================================
+   6. DESKTOP HOVER POPOVER
+   ============================================================
+   TSX renders .preview-popover with modifier .arrow-top or
+   .arrow-bottom. CSS var --arrow-offset is set inline. We draw
+   the arrow with a ::before pseudo-element (no separate
+   <preview-arrow> div in the markup).
+   ============================================================ */
+.fxdir-root .preview-popover {
+  position: fixed;
+  width: 320px;
+  background: var(--bg-1);
+  border: 1px solid var(--brand-black);
+  box-shadow: var(--shadow-brutalist-sm);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  font-family: inherit;
+  color: var(--fg-1);
+  animation: fxdir-fadein 120ms ease;
+}
+.fxdir-root .preview-popover::before {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--bg-1);
+  border: 1px solid var(--brand-black);
+  transform: rotate(45deg);
+  left: calc(var(--arrow-offset, 50%) - 5px);
+}
+.fxdir-root .preview-popover.arrow-top::before {
+  top: -6px;
+  border-right: 0;
+  border-bottom: 0;
+}
+.fxdir-root .preview-popover.arrow-bottom::before {
+  bottom: -6px;
+  border-left: 0;
+  border-top: 0;
+}
+
+.fxdir-root .popover-head {
+  display: flex;
+  gap: 10px;
+  padding: 12px 12px 10px;
+  align-items: flex-start;
+  border-bottom: 1px solid var(--gray-200);
+  position: relative;
+}
+.fxdir-root .popover-logo {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--brand-black);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--bg-1);
+}
+.fxdir-root .popover-logo img { width: 70%; height: 70%; object-fit: contain; }
+.fxdir-root .popover-logo .initials { font-size: 15px; font-weight: 700; }
+.fxdir-root .popover-title {
+  min-width: 0;
+  flex: 1;
+  padding-right: 22px;
+}
+.fxdir-root .popover-name {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.fxdir-root .popover-section {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+.fxdir-root .popover-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--brand-black);
+  background: var(--bg-1);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--fg-1);
+}
+.fxdir-root .popover-close:hover {
+  background: var(--brand-black);
+  color: var(--brand-white);
+}
+.fxdir-root .popover-tagline {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--fg-1);
+  border-left: 2px solid var(--brand-green);
+  padding: 10px 12px 4px;
+  padding-left: 12px;
+  margin-left: 12px;
+  margin-top: 10px;
+}
+.fxdir-root .popover-desc {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--gray-600);
+  padding: 4px 12px 8px;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.fxdir-root .popover-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  padding: 8px 12px 10px;
+}
+.fxdir-root .popover-meta > div {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  font-size: 11px;
+}
+.fxdir-root .popover-meta span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+}
+.fxdir-root .popover-meta b {
+  color: var(--fg-1);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.fxdir-root .popover-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 4px;
+  padding: 8px;
+  border-top: 1px solid var(--gray-200);
+  background: var(--gray-50);
+}
+.fxdir-root .popover-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 8px 4px;
+  border: 1px solid var(--brand-black);
+  background: var(--bg-1);
+  text-decoration: none;
+  color: var(--brand-black);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.fxdir-root .popover-links a:hover {
+  background: var(--brand-black);
+  color: var(--brand-white);
+}
+
+/* ============================================================
+   7. MOBILE MAP — horizontal scroll rails
+   ============================================================ */
+.fxdir-root .mm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px 16px 60px;
+}
+.fxdir-root .mm-group { padding: 8px 0 4px; }
+.fxdir-root .mm-group:not(:first-of-type) {
+  border-top: 2px solid var(--brand-black);
+  margin-top: 16px;
+  padding-top: 18px;
+}
+.fxdir-root .mm-group-head {
+  margin-bottom: 14px;
+  padding: 0 4px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.fxdir-root .mm-group-num {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+  margin-bottom: 3px;
+}
+.fxdir-root .mm-group-title {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  line-height: 1.3;
+  color: var(--gray-700);
+  margin: 6px 4px 0;
+}
+.fxdir-root .mm-group-meta {
+  font-size: 22px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* Section inside mobile map */
+.fxdir-root .mm-section { margin: 0 0 18px; padding: 0 4px; }
+.fxdir-root .mm-section-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0 6px 10px;
+  margin-bottom: 8px;
+  border-left: 3px solid var(--brand-black);
+  border-bottom: 1px solid var(--brand-black);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.fxdir-root .mm-section-head .swatch {
+  width: 9px;
+  height: 9px;
+  display: inline-block;
+}
+.fxdir-root .mm-section-count {
+  font-size: 10px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--gray-500);
+  margin-left: auto;
+}
+
+/* Category strip */
+.fxdir-root .mm-cat { margin: 0 0 14px; }
+.fxdir-root .mm-cat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px 4px;
+}
+.fxdir-root .mm-cat-name {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gray-700);
+}
+.fxdir-root .mm-cat-count {
+  font-size: 9px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--gray-400);
+}
+
+/* Horizontal-scroll rail */
+.fxdir-root .mm-rail {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 16px 8px;
+  margin: 0 -16px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scroll-padding-left: 16px;
+}
+.fxdir-root .mm-rail::-webkit-scrollbar { display: none; }
+
+.fxdir-root .mm-tile {
+  flex: 0 0 auto;
+  width: 88px;
+  border: 1px solid var(--brand-black);
+  background: var(--bg-1);
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 0;
+  scroll-snap-align: start;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 120ms ease;
+}
+.fxdir-root .mm-tile:active { transform: scale(0.96); }
+.fxdir-root .mm-tile.selected {
+  border: 2px solid var(--brand-green);
+  box-shadow: var(--shadow-brutalist-sm);
+}
+.fxdir-root .mm-tile.dim { opacity: 0.25; }
+
+.fxdir-root .mm-tile-logo {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-1);
+  overflow: hidden;
+}
+.fxdir-root .mm-tile-logo img {
+  width: 60%;
+  height: 60%;
+  object-fit: contain;
+}
+.fxdir-root .mm-tile-logo .initials {
+  font-weight: 700;
+  font-size: 14px;
+}
+.fxdir-root .mm-tile-name {
+  font-size: 10px;
+  font-weight: 600;
+  text-align: center;
+  padding: 5px 4px 6px;
+  border-top: 1px solid var(--gray-200);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.1;
+  color: var(--gray-800);
+}
+
+/* ============================================================
+   8. MOBILE BOTTOM SHEET
+   ============================================================ */
+.fxdir-root .sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 99;
+  animation: fxdir-fadein 200ms ease;
+}
+.fxdir-root .bottom-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  background: var(--bg-1);
+  border-top: 2px solid var(--brand-black);
+  box-shadow: 0 -6px 0 0 var(--brand-black);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  font-family: inherit;
+  color: var(--fg-1);
+  animation: fxdir-slideup 280ms cubic-bezier(0.4, 0, 0.2, 1);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.fxdir-root .sheet-handle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0 6px;
+}
+.fxdir-root .sheet-handle::before {
+  content: "";
+  width: 44px;
+  height: 4px;
+  background: var(--gray-300);
+  border-radius: 2px;
+}
+.fxdir-root .sheet-head {
+  display: flex;
+  gap: 14px;
+  padding: 4px 20px 16px;
+  align-items: flex-start;
+  border-bottom: 1px solid var(--gray-200);
+}
+.fxdir-root .sheet-logo {
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--brand-black);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--bg-1);
+}
+.fxdir-root .sheet-logo img { width: 72%; height: 72%; object-fit: contain; }
+.fxdir-root .sheet-logo .initials { font-size: 18px; font-weight: 700; }
+.fxdir-root .sheet-title {
+  min-width: 0;
+  flex: 1;
+}
+.fxdir-root .sheet-name {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+.fxdir-root .sheet-section {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.fxdir-root .sheet-tagline {
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--fg-1);
+  border-left: 3px solid var(--brand-green);
+  padding-left: 12px;
+  margin: 16px 20px 0;
+}
+.fxdir-root .sheet-desc {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--gray-600);
+  margin: 14px 20px;
+}
+.fxdir-root .sheet-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 16px;
+  padding: 14px 20px;
+  border-top: 1px solid var(--gray-200);
+}
+.fxdir-root .sheet-meta > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.fxdir-root .sheet-meta span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray-500);
+}
+.fxdir-root .sheet-meta b {
+  font-size: 13px;
+  color: var(--fg-1);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.fxdir-root .sheet-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 6px;
+  padding: 14px 20px;
+  border-top: 1px solid var(--gray-200);
+  background: var(--gray-50);
+}
+.fxdir-root .sheet-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 6px;
+  border: 1px solid var(--brand-black);
+  background: var(--bg-1);
+  text-decoration: none;
+  color: var(--brand-black);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.fxdir-root .sheet-links a:hover {
+  background: var(--brand-black);
+  color: var(--brand-white);
+}
+
+/* ============================================================
+   9. ANIMATIONS — namespaced
+   ============================================================ */
+@keyframes fxdir-pulse  { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+@keyframes fxdir-fadein { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fxdir-slideup {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0); }
+}
+
+/* ============================================================
+   10. RESPONSIVE BREAKPOINTS
+   ============================================================ */
+/* Tablet (≤1024) — tighter outer padding */
+@media (max-width: 1024px) {
+  .fxdir-root .hero { padding: 36px 20px 22px; }
+  .fxdir-root .toolbar-inner { padding: 10px 20px; }
+  .fxdir-root .stack-map { padding: 20px 20px 60px; }
+  .fxdir-root .tile-grid {
+    grid-template-columns: repeat(auto-fill, minmax(82px, 1fr));
+  }
+}
+
+/* Mobile (≤720) — chips overflow as single row, hero condenses */
+@media (max-width: 720px) {
+  .fxdir-root .hero { padding: 24px 16px 18px; }
+  .fxdir-root .hero h1 { font-size: clamp(34px, 11vw, 52px); line-height: 0.95; }
+  .fxdir-root .hero .lede { font-size: 14px; line-height: 1.5; }
+  .fxdir-root .hero-stats { gap: 22px; margin-top: 20px; }
+  .fxdir-root .hero-stat .num { font-size: 22px; }
+  .fxdir-root .hero-stat .lbl { font-size: 9px; }
+  .fxdir-root .toolbar { top: 53px; }
+  .fxdir-root .toolbar-inner {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 10px 16px;
+  }
+}
+
+/* Very narrow phones — even smaller tile grid */
+@media (max-width: 380px) {
+  .fxdir-root .hero { padding: 20px 14px 16px; }
+  .fxdir-root .toolbar-inner { padding: 8px 12px; }
+}

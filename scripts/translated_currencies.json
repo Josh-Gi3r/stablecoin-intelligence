@@ -1,0 +1,2810 @@
+{
+  "Indonesia Rupiah": {
+    "zh": {
+      "name": "印尼卢比",
+      "country": "印度尼西亚"
+    },
+    "id": {
+      "name": "Rupiah Indonesia",
+      "country": "Indonesia"
+    },
+    "ms": {
+      "name": "Rupiah Indonesia",
+      "country": "Indonesia"
+    },
+    "pt-br": {
+      "name": "Rupia indonésia",
+      "country": "Indonésia"
+    }
+  },
+  "United Arab Emirates dirham": {
+    "zh": {
+      "name": "阿联酋迪拉姆",
+      "country": "阿拉伯联合酋长国"
+    },
+    "id": {
+      "name": "Dirham Uni Emirat Arab",
+      "country": "Uni Emirat Arab"
+    },
+    "ms": {
+      "name": "Dirham UAE",
+      "country": "Emiriah Arab Bersatu"
+    },
+    "pt-br": {
+      "name": "Dirham dos Emirados Árabes Unidos",
+      "country": "Emirados Árabes Unidos"
+    }
+  },
+  "Afghan afghani": {
+    "zh": {
+      "name": "阿富汗尼",
+      "country": "阿富汗"
+    },
+    "id": {
+      "name": "Afghani Afganistan",
+      "country": "Afganistan"
+    },
+    "ms": {
+      "name": "Afghani Afghanistan",
+      "country": "Afghanistan"
+    },
+    "pt-br": {
+      "name": "Afegane",
+      "country": "Afeganistão"
+    }
+  },
+  "Albanian lek": {
+    "zh": {
+      "name": "阿尔巴尼亚列克",
+      "country": "阿尔巴尼亚"
+    },
+    "id": {
+      "name": "Lek Albania",
+      "country": "Albania"
+    },
+    "ms": {
+      "name": "Lek Albania",
+      "country": "Albania"
+    },
+    "pt-br": {
+      "name": "Lek albanês",
+      "country": "Albânia"
+    }
+  },
+  "Armenian dram": {
+    "zh": {
+      "name": "亚美尼亚德拉姆",
+      "country": "亚美尼亚"
+    },
+    "id": {
+      "name": "Dram Armenia",
+      "country": "Armenia"
+    },
+    "ms": {
+      "name": "Dram Armenia",
+      "country": "Armenia"
+    },
+    "pt-br": {
+      "name": "Dram armênio",
+      "country": "Armênia"
+    }
+  },
+  "Angolan kwanza": {
+    "zh": {
+      "name": "安哥拉宽扎",
+      "country": "安哥拉"
+    },
+    "id": {
+      "name": "Kwanza Angola",
+      "country": "Angola"
+    },
+    "ms": {
+      "name": "Kwanza Angola",
+      "country": "Angola"
+    },
+    "pt-br": {
+      "name": "Kwanza angolano",
+      "country": "Angola"
+    }
+  },
+  "Argentine peso": {
+    "zh": {
+      "name": "阿根廷比索",
+      "country": "阿根廷"
+    },
+    "id": {
+      "name": "Peso Argentina",
+      "country": "Argentina"
+    },
+    "ms": {
+      "name": "Peso Argentina",
+      "country": "Argentina"
+    },
+    "pt-br": {
+      "name": "Peso argentino",
+      "country": "Argentina"
+    }
+  },
+  "Aruban florin": {
+    "zh": {
+      "name": "阿鲁巴弗罗林",
+      "country": "阿鲁巴"
+    },
+    "id": {
+      "name": "Florin Aruba",
+      "country": "Aruba"
+    },
+    "ms": {
+      "name": "Florin Aruba",
+      "country": "Aruba"
+    },
+    "pt-br": {
+      "name": "Florim arubano",
+      "country": "Aruba"
+    }
+  },
+  "Azerbaijani manat": {
+    "zh": {
+      "name": "阿塞拜疆马纳特",
+      "country": "阿塞拜疆"
+    },
+    "id": {
+      "name": "Manat Azerbaijan",
+      "country": "Azerbaijan"
+    },
+    "ms": {
+      "name": "Manat Azerbaijan",
+      "country": "Azerbaijan"
+    },
+    "pt-br": {
+      "name": "Manat azeri",
+      "country": "Azerbaijão"
+    }
+  },
+  "Bosnia and Herzegovina convertible mark": {
+    "zh": {
+      "name": "波黑可兑换马克",
+      "country": "波斯尼亚和黑塞哥维那"
+    },
+    "id": {
+      "name": "Mark Konvertibel Bosnia dan Herzegovina",
+      "country": "Bosnia dan Herzegovina"
+    },
+    "ms": {
+      "name": "Mark Boleh Tukar Bosnia dan Herzegovina",
+      "country": "Bosnia dan Herzegovina"
+    },
+    "pt-br": {
+      "name": "Marco conversível da Bósnia e Herzegovina",
+      "country": "Bósnia e Herzegovina"
+    }
+  },
+  "Barbadian dollar": {
+    "zh": {
+      "name": "巴巴多斯元",
+      "country": "巴巴多斯"
+    },
+    "id": {
+      "name": "Dolar Barbados",
+      "country": "Barbados"
+    },
+    "ms": {
+      "name": "Dolar Barbados",
+      "country": "Barbados"
+    },
+    "pt-br": {
+      "name": "Dólar de Barbados",
+      "country": "Barbados"
+    }
+  },
+  "Bangladeshi taka": {
+    "zh": {
+      "name": "孟加拉塔卡",
+      "country": "孟加拉国"
+    },
+    "id": {
+      "name": "Taka Bangladesh",
+      "country": "Bangladesh"
+    },
+    "ms": {
+      "name": "Taka Bangladesh",
+      "country": "Bangladesh"
+    },
+    "pt-br": {
+      "name": "Taka bengali",
+      "country": "Bangladesh"
+    }
+  },
+  "Bulgarian lev": {
+    "zh": {
+      "name": "保加利亚列弗",
+      "country": "保加利亚"
+    },
+    "id": {
+      "name": "Lev Bulgaria",
+      "country": "Bulgaria"
+    },
+    "ms": {
+      "name": "Lev Bulgaria",
+      "country": "Bulgaria"
+    },
+    "pt-br": {
+      "name": "Lev búlgaro",
+      "country": "Bulgária"
+    }
+  },
+  "Bahraini dinar": {
+    "zh": {
+      "name": "巴林第纳尔",
+      "country": "巴林"
+    },
+    "id": {
+      "name": "Dinar Bahrain",
+      "country": "Bahrain"
+    },
+    "ms": {
+      "name": "Dinar Bahrain",
+      "country": "Bahrain"
+    },
+    "pt-br": {
+      "name": "Dinar do Bahrein",
+      "country": "Bahrein"
+    }
+  },
+  "Burundian franc": {
+    "zh": {
+      "name": "布隆迪法郎",
+      "country": "布隆迪"
+    },
+    "id": {
+      "name": "Franc Burundi",
+      "country": "Burundi"
+    },
+    "ms": {
+      "name": "Franc Burundi",
+      "country": "Burundi"
+    },
+    "pt-br": {
+      "name": "Franco do Burundi",
+      "country": "Burundi"
+    }
+  },
+  "Bermudian dollar": {
+    "zh": {
+      "name": "百慕大元",
+      "country": "百慕大"
+    },
+    "id": {
+      "name": "Dolar Bermuda",
+      "country": "Bermuda"
+    },
+    "ms": {
+      "name": "Dolar Bermuda",
+      "country": "Bermuda"
+    },
+    "pt-br": {
+      "name": "Dólar bermudense",
+      "country": "Bermudas"
+    }
+  },
+  "Brunei dollar": {
+    "zh": {
+      "name": "文莱元",
+      "country": "文莱"
+    },
+    "id": {
+      "name": "Dolar Brunei",
+      "country": "Brunei"
+    },
+    "ms": {
+      "name": "Dolar Brunei",
+      "country": "Brunei"
+    },
+    "pt-br": {
+      "name": "Dólar de Brunei",
+      "country": "Brunei"
+    }
+  },
+  "Bolivian boliviano": {
+    "zh": {
+      "name": "玻利维亚诺",
+      "country": "玻利维亚"
+    },
+    "id": {
+      "name": "Boliviano Bolivia",
+      "country": "Bolivia"
+    },
+    "ms": {
+      "name": "Boliviano Bolivia",
+      "country": "Bolivia"
+    },
+    "pt-br": {
+      "name": "Boliviano",
+      "country": "Bolívia"
+    }
+  },
+  "Brazilian real": {
+    "zh": {
+      "name": "巴西雷亚尔",
+      "country": "巴西"
+    },
+    "id": {
+      "name": "Real Brasil",
+      "country": "Brasil"
+    },
+    "ms": {
+      "name": "Real Brazil",
+      "country": "Brazil"
+    },
+    "pt-br": {
+      "name": "Real brasileiro",
+      "country": "Brasil"
+    }
+  },
+  "Bahamian dollar": {
+    "zh": {
+      "name": "巴哈马元",
+      "country": "巴哈马"
+    },
+    "id": {
+      "name": "Dolar Bahama",
+      "country": "Bahama"
+    },
+    "ms": {
+      "name": "Dolar Bahamas",
+      "country": "Bahamas"
+    },
+    "pt-br": {
+      "name": "Dólar bahamense",
+      "country": "Bahamas"
+    }
+  },
+  "Bhutanese ngultrum": {
+    "zh": {
+      "name": "不丹努尔特鲁姆",
+      "country": "不丹"
+    },
+    "id": {
+      "name": "Ngultrum Bhutan",
+      "country": "Bhutan"
+    },
+    "ms": {
+      "name": "Ngultrum Bhutan",
+      "country": "Bhutan"
+    },
+    "pt-br": {
+      "name": "Ngultrum butanês",
+      "country": "Butão"
+    }
+  },
+  "Botswana pula": {
+    "zh": {
+      "name": "博茨瓦纳普拉",
+      "country": "博茨瓦纳"
+    },
+    "id": {
+      "name": "Pula Botswana",
+      "country": "Botswana"
+    },
+    "ms": {
+      "name": "Pula Botswana",
+      "country": "Botswana"
+    },
+    "pt-br": {
+      "name": "Pula de Botswana",
+      "country": "Botswana"
+    }
+  },
+  "Belarusian ruble": {
+    "zh": {
+      "name": "白俄罗斯卢布",
+      "country": "白俄罗斯"
+    },
+    "id": {
+      "name": "Rubel Belarusia",
+      "country": "Belarus"
+    },
+    "ms": {
+      "name": "Ruble Belarus",
+      "country": "Belarus"
+    },
+    "pt-br": {
+      "name": "Rublo bielorrusso",
+      "country": "Belarus (Bielorrússia)"
+    }
+  },
+  "Belize dollar": {
+    "zh": {
+      "name": "伯利兹元",
+      "country": "伯利兹"
+    },
+    "id": {
+      "name": "Dolar Belize",
+      "country": "Belize"
+    },
+    "ms": {
+      "name": "Dolar Belize",
+      "country": "Belize"
+    },
+    "pt-br": {
+      "name": "Dólar de Belize",
+      "country": "Belize"
+    }
+  },
+  "Canadian dollar": {
+    "zh": {
+      "name": "加拿大元",
+      "country": "加拿大"
+    },
+    "id": {
+      "name": "Dolar Kanada",
+      "country": "Kanada"
+    },
+    "ms": {
+      "name": "Dolar Kanada",
+      "country": "Kanada"
+    },
+    "pt-br": {
+      "name": "Dólar canadense",
+      "country": "Canadá"
+    }
+  },
+  "Congolese franc": {
+    "zh": {
+      "name": "刚果法郎",
+      "country": "刚果民主共和国"
+    },
+    "id": {
+      "name": "Franc Kongo",
+      "country": "Republik Demokratik Kongo"
+    },
+    "ms": {
+      "name": "Franc Congo",
+      "country": "Republik Demokratik Congo"
+    },
+    "pt-br": {
+      "name": "Franco congolês",
+      "country": "República Democrática do Congo"
+    }
+  },
+  "Swiss franc": {
+    "zh": {
+      "name": "瑞士法郎",
+      "country": "列支敦士登 (及瑞士)"
+    },
+    "id": {
+      "name": "Franc Swiss",
+      "country": "Liechtenstein"
+    },
+    "ms": {
+      "name": "Franc Swiss",
+      "country": "Liechtenstein"
+    },
+    "pt-br": {
+      "name": "Franco suíço",
+      "country": "Liechtenstein"
+    }
+  },
+  "Chilean peso": {
+    "zh": {
+      "name": "智利比索",
+      "country": "智利"
+    },
+    "id": {
+      "name": "Peso Chili",
+      "country": "Chili"
+    },
+    "ms": {
+      "name": "Peso Chile",
+      "country": "Chile"
+    },
+    "pt-br": {
+      "name": "Peso chileno",
+      "country": "Chile"
+    }
+  },
+  "Renminbi": {
+    "zh": {
+      "name": "人民币",
+      "country": "中国"
+    },
+    "id": {
+      "name": "Yuan Tiongkok",
+      "country": "Tiongkok"
+    },
+    "ms": {
+      "name": "Yuan China",
+      "country": "China"
+    },
+    "pt-br": {
+      "name": "Renminbi",
+      "country": "China"
+    }
+  },
+  "Colombian peso": {
+    "zh": {
+      "name": "哥伦比亚比索",
+      "country": "哥伦比亚"
+    },
+    "id": {
+      "name": "Peso Kolombia",
+      "country": "Kolombia"
+    },
+    "ms": {
+      "name": "Peso Colombia",
+      "country": "Colombia"
+    },
+    "pt-br": {
+      "name": "Peso colombiano",
+      "country": "Colômbia"
+    }
+  },
+  "Costa Rican colón": {
+    "zh": {
+      "name": "哥斯达黎加科朗",
+      "country": "哥斯达黎加"
+    },
+    "id": {
+      "name": "Colón Kosta Rika",
+      "country": "Kosta Rika"
+    },
+    "ms": {
+      "name": "Colón Costa Rica",
+      "country": "Costa Rica"
+    },
+    "pt-br": {
+      "name": "Colón costarriquenho",
+      "country": "Costa Rica"
+    }
+  },
+  "Cuban peso": {
+    "zh": {
+      "name": "古巴比索",
+      "country": "古巴"
+    },
+    "id": {
+      "name": "Peso Kuba",
+      "country": "Kuba"
+    },
+    "ms": {
+      "name": "Peso Cuba",
+      "country": "Cuba"
+    },
+    "pt-br": {
+      "name": "Peso cubano",
+      "country": "Cuba"
+    }
+  },
+  "Cape Verdean escudo": {
+    "zh": {
+      "name": "佛得角埃斯库多",
+      "country": "佛得角"
+    },
+    "id": {
+      "name": "Escudo Tanjung Verde",
+      "country": "Tanjung Verde"
+    },
+    "ms": {
+      "name": "Escudo Tanjung Verde",
+      "country": "Tanjung Verde"
+    },
+    "pt-br": {
+      "name": "Escudo cabo-verdiano",
+      "country": "Cabo Verde"
+    }
+  },
+  "Czech koruna": {
+    "zh": {
+      "name": "捷克克朗",
+      "country": "捷克共和国"
+    },
+    "id": {
+      "name": "Koruna Ceko",
+      "country": "Republik Ceko"
+    },
+    "ms": {
+      "name": "Koruna Czech",
+      "country": "Republik Czech"
+    },
+    "pt-br": {
+      "name": "Coroa checa",
+      "country": "República Checa"
+    }
+  },
+  "Djiboutian franc": {
+    "zh": {
+      "name": "吉布提法郎",
+      "country": "吉布提"
+    },
+    "id": {
+      "name": "Franc Djibouti",
+      "country": "Djibouti"
+    },
+    "ms": {
+      "name": "Franc Djibouti",
+      "country": "Djibouti"
+    },
+    "pt-br": {
+      "name": "Franco do Djibuti",
+      "country": "Djibuti"
+    }
+  },
+  "Danish krone": {
+    "zh": {
+      "name": "丹麦克朗",
+      "country": "丹麦"
+    },
+    "id": {
+      "name": "Krone Denmark",
+      "country": "Denmark"
+    },
+    "ms": {
+      "name": "Krone Denmark",
+      "country": "Denmark"
+    },
+    "pt-br": {
+      "name": "Coroa dinamarquesa",
+      "country": "Dinamarca"
+    }
+  },
+  "Dominican peso": {
+    "zh": {
+      "name": "多米尼加比索",
+      "country": "多米尼加共和国"
+    },
+    "id": {
+      "name": "Peso Dominika",
+      "country": "Republik Dominika"
+    },
+    "ms": {
+      "name": "Peso Dominika",
+      "country": "Republik Dominika"
+    },
+    "pt-br": {
+      "name": "Peso dominicano",
+      "country": "República Dominicana"
+    }
+  },
+  "Algerian dinar": {
+    "zh": {
+      "name": "阿尔及利亚第纳尔",
+      "country": "阿尔及利亚"
+    },
+    "id": {
+      "name": "Dinar Aljazair",
+      "country": "Aljazair"
+    },
+    "ms": {
+      "name": "Dinar Algeria",
+      "country": "Algeria"
+    },
+    "pt-br": {
+      "name": "Dinar argelino",
+      "country": "Argélia"
+    }
+  },
+  "Egyptian pound": {
+    "zh": {
+      "name": "埃及镑",
+      "country": "埃及"
+    },
+    "id": {
+      "name": "Pound Mesir",
+      "country": "Mesir"
+    },
+    "ms": {
+      "name": "Paun Mesir",
+      "country": "Mesir"
+    },
+    "pt-br": {
+      "name": "Libra egípcia",
+      "country": "Egito"
+    }
+  },
+  "Eritrean nakfa": {
+    "zh": {
+      "name": "厄立特里亚纳克法",
+      "country": "厄立特里亚"
+    },
+    "id": {
+      "name": "Nakfa Eritrea",
+      "country": "Eritrea"
+    },
+    "ms": {
+      "name": "Nakfa Eritrea",
+      "country": "Eritrea"
+    },
+    "pt-br": {
+      "name": "Nakfa eritreu",
+      "country": "Eritreia"
+    }
+  },
+  "Ethiopian birr": {
+    "zh": {
+      "name": "埃塞俄比亚比尔",
+      "country": "埃塞俄比亚"
+    },
+    "id": {
+      "name": "Birr Ethiopia",
+      "country": "Ethiopia"
+    },
+    "ms": {
+      "name": "Birr Ethiopia",
+      "country": "Ethiopia"
+    },
+    "pt-br": {
+      "name": "Birr etíope",
+      "country": "Etiópia"
+    }
+  },
+  "Euro": {
+    "zh": {
+      "name": "欧元",
+      "country": "欧盟"
+    },
+    "id": {
+      "name": "Euro",
+      "country": "Uni Eropa"
+    },
+    "ms": {
+      "name": "Euro",
+      "country": "Kesatuan Eropah"
+    },
+    "pt-br": {
+      "name": "Euro",
+      "country": "União Europeia"
+    }
+  },
+  "Fijian dollar": {
+    "zh": {
+      "name": "斐济元",
+      "country": "斐济"
+    },
+    "id": {
+      "name": "Dolar Fiji",
+      "country": "Fiji"
+    },
+    "ms": {
+      "name": "Dolar Fiji",
+      "country": "Fiji"
+    },
+    "pt-br": {
+      "name": "Dólar de Fiji",
+      "country": "Fiji"
+    }
+  },
+  "Falkland Islands pound": {
+    "zh": {
+      "name": "福克兰群岛镑",
+      "country": "福克兰群岛"
+    },
+    "id": {
+      "name": "Pound Kepulauan Falkland",
+      "country": "Kepulauan Falkland"
+    },
+    "ms": {
+      "name": "Paun Kepulauan Falkland",
+      "country": "Kepulauan Falkland"
+    },
+    "pt-br": {
+      "name": "Libra das Malvinas",
+      "country": "Ilhas Malvinas"
+    }
+  },
+  "Sterling": {
+    "zh": {
+      "name": "英镑",
+      "country": "英国"
+    },
+    "id": {
+      "name": "Pound Sterling",
+      "country": "Britania Raya"
+    },
+    "ms": {
+      "name": "Paun Sterling",
+      "country": "United Kingdom"
+    },
+    "pt-br": {
+      "name": "Libra esterlina",
+      "country": "Reino Unido"
+    }
+  },
+  "Georgian lari": {
+    "zh": {
+      "name": "格鲁吉亚拉里",
+      "country": "格鲁吉亚"
+    },
+    "id": {
+      "name": "Lari Georgia",
+      "country": "Georgia"
+    },
+    "ms": {
+      "name": "Lari Georgia",
+      "country": "Georgia"
+    },
+    "pt-br": {
+      "name": "Lari georgiano",
+      "country": "Geórgia"
+    }
+  },
+  "Ghanaian cedi": {
+    "zh": {
+      "name": "加纳塞地",
+      "country": "加纳"
+    },
+    "id": {
+      "name": "Cedi Ghana",
+      "country": "Ghana"
+    },
+    "ms": {
+      "name": "Cedi Ghana",
+      "country": "Ghana"
+    },
+    "pt-br": {
+      "name": "Cedi ganês",
+      "country": "Gana"
+    }
+  },
+  "Gibraltar pound": {
+    "zh": {
+      "name": "直布罗陀镑",
+      "country": "直布罗陀"
+    },
+    "id": {
+      "name": "Pound Gibraltar",
+      "country": "Gibraltar"
+    },
+    "ms": {
+      "name": "Paun Gibraltar",
+      "country": "Gibraltar"
+    },
+    "pt-br": {
+      "name": "Libra de Gibraltar",
+      "country": "Gibraltar"
+    }
+  },
+  "Gambian dalasi": {
+    "zh": {
+      "name": "冈比亚达拉西",
+      "country": "冈比亚"
+    },
+    "id": {
+      "name": "Dalasi Gambia",
+      "country": "Gambia"
+    },
+    "ms": {
+      "name": "Dalasi Gambia",
+      "country": "Gambia"
+    },
+    "pt-br": {
+      "name": "Dalasi gambiano",
+      "country": "Gâmbia"
+    }
+  },
+  "Guinean franc": {
+    "zh": {
+      "name": "几内亚法郎",
+      "country": "几内亚"
+    },
+    "id": {
+      "name": "Franc Guinea",
+      "country": "Guinea"
+    },
+    "ms": {
+      "name": "Franc Guinea",
+      "country": "Guinea"
+    },
+    "pt-br": {
+      "name": "Franco guineense",
+      "country": "Guiné"
+    }
+  },
+  "Guatemalan quetzal": {
+    "zh": {
+      "name": "危地马拉格查尔",
+      "country": "危地马拉"
+    },
+    "id": {
+      "name": "Quetzal Guatemala",
+      "country": "Guatemala"
+    },
+    "ms": {
+      "name": "Quetzal Guatemala",
+      "country": "Guatemala"
+    },
+    "pt-br": {
+      "name": "Quetzal guatemalteco",
+      "country": "Guatemala"
+    }
+  },
+  "Guyanese dollar": {
+    "zh": {
+      "name": "圭亚那元",
+      "country": "圭亚那"
+    },
+    "id": {
+      "name": "Dolar Guyana",
+      "country": "Guyana"
+    },
+    "ms": {
+      "name": "Dolar Guyana",
+      "country": "Guyana"
+    },
+    "pt-br": {
+      "name": "Dólar guianense",
+      "country": "Guiana"
+    }
+  },
+  "Hong Kong dollar": {
+    "zh": {
+      "name": "港元",
+      "country": "香港"
+    },
+    "id": {
+      "name": "Dolar Hong Kong",
+      "country": "Hong Kong"
+    },
+    "ms": {
+      "name": "Dolar Hong Kong",
+      "country": "Hong Kong"
+    },
+    "pt-br": {
+      "name": "Dólar de Hong Kong",
+      "country": "Hong Kong"
+    }
+  },
+  "Honduran lempira": {
+    "zh": {
+      "name": "宏都拉斯伦皮拉",
+      "country": "洪都拉斯"
+    },
+    "id": {
+      "name": "Lempira Honduras",
+      "country": "Honduras"
+    },
+    "ms": {
+      "name": "Lempira Honduras",
+      "country": "Honduras"
+    },
+    "pt-br": {
+      "name": "Lempira hondurenha",
+      "country": "Honduras"
+    }
+  },
+  "Haitian gourde": {
+    "zh": {
+      "name": "海地古德",
+      "country": "海地"
+    },
+    "id": {
+      "name": "Gourde Haiti",
+      "country": "Haiti"
+    },
+    "ms": {
+      "name": "Gourde Haiti",
+      "country": "Haiti"
+    },
+    "pt-br": {
+      "name": "Gourde haitiano",
+      "country": "Haiti"
+    }
+  },
+  "Hungarian forint": {
+    "zh": {
+      "name": "匈牙利福林",
+      "country": "匈牙利"
+    },
+    "id": {
+      "name": "Forint Hungaria",
+      "country": "Hungaria"
+    },
+    "ms": {
+      "name": "Forint Hungary",
+      "country": "Hungary"
+    },
+    "pt-br": {
+      "name": "Forint húngaro",
+      "country": "Hungria"
+    }
+  },
+  "Indonesian rupiah": {
+    "zh": {
+      "name": "印尼卢比",
+      "country": "印度尼西亚"
+    },
+    "id": {
+      "name": "Rupiah Indonesia",
+      "country": "Indonesia"
+    },
+    "ms": {
+      "name": "Rupiah Indonesia",
+      "country": "Indonesia"
+    },
+    "pt-br": {
+      "name": "Rupia indonésia",
+      "country": "Indonésia"
+    }
+  },
+  "Israeli new shekel": {
+    "zh": {
+      "name": "以色列新谢克尔",
+      "country": "以色列"
+    },
+    "id": {
+      "name": "Shekel Baru Israel",
+      "country": "Israel"
+    },
+    "ms": {
+      "name": "Shekel Baru Israel",
+      "country": "Israel"
+    },
+    "pt-br": {
+      "name": "Novo shekel israelense",
+      "country": "Israel"
+    }
+  },
+  "Indian rupee": {
+    "zh": {
+      "name": "印度卢比",
+      "country": "印度"
+    },
+    "id": {
+      "name": "Rupee India",
+      "country": "India"
+    },
+    "ms": {
+      "name": "Rupee India",
+      "country": "India"
+    },
+    "pt-br": {
+      "name": "Rupia indiana",
+      "country": "Índia"
+    }
+  },
+  "Iraqi dinar": {
+    "zh": {
+      "name": "伊拉克第纳尔",
+      "country": "伊拉克"
+    },
+    "id": {
+      "name": "Dinar Irak",
+      "country": "Irak"
+    },
+    "ms": {
+      "name": "Dinar Iraq",
+      "country": "Iraq"
+    },
+    "pt-br": {
+      "name": "Dinar iraquiano",
+      "country": "Iraque"
+    }
+  },
+  "Iranian rial": {
+    "zh": {
+      "name": "伊朗里亚尔",
+      "country": "伊朗"
+    },
+    "id": {
+      "name": "Rial Iran",
+      "country": "Iran"
+    },
+    "ms": {
+      "name": "Rial Iran",
+      "country": "Iran"
+    },
+    "pt-br": {
+      "name": "Rial iraniano",
+      "country": "Irã"
+    }
+  },
+  "Icelandic króna": {
+    "zh": {
+      "name": "冰岛克朗",
+      "country": "冰岛"
+    },
+    "id": {
+      "name": "Krona Islandia",
+      "country": "Islandia"
+    },
+    "ms": {
+      "name": "Krona Iceland",
+      "country": "Iceland"
+    },
+    "pt-br": {
+      "name": "Coroa islandesa",
+      "country": "Islândia"
+    }
+  },
+  "Jamaican dollar": {
+    "zh": {
+      "name": "牙买加元",
+      "country": "牙买加"
+    },
+    "id": {
+      "name": "Dolar Jamaika",
+      "country": "Jamaika"
+    },
+    "ms": {
+      "name": "Dolar Jamaica",
+      "country": "Jamaica"
+    },
+    "pt-br": {
+      "name": "Dólar jamaicano",
+      "country": "Jamaica"
+    }
+  },
+  "Jordanian dinar": {
+    "zh": {
+      "name": "约旦第纳尔",
+      "country": "约旦"
+    },
+    "id": {
+      "name": "Dinar Yordania",
+      "country": "Yordania"
+    },
+    "ms": {
+      "name": "Dinar Jordan",
+      "country": "Jordan"
+    },
+    "pt-br": {
+      "name": "Dinar jordaniano",
+      "country": "Jordânia"
+    }
+  },
+  "Japanese yen": {
+    "zh": {
+      "name": "日元",
+      "country": "日本"
+    },
+    "id": {
+      "name": "Yen Jepang",
+      "country": "Jepang"
+    },
+    "ms": {
+      "name": "Yen Jepun",
+      "country": "Jepun"
+    },
+    "pt-br": {
+      "name": "Iene",
+      "country": "Japão"
+    }
+  },
+  "Kenyan shilling": {
+    "zh": {
+      "name": "肯尼亚先令",
+      "country": "肯尼亚"
+    },
+    "id": {
+      "name": "Shilling Kenya",
+      "country": "Kenya"
+    },
+    "ms": {
+      "name": "Shilling Kenya",
+      "country": "Kenya"
+    },
+    "pt-br": {
+      "name": "Xelim queniano",
+      "country": "Quênia"
+    }
+  },
+  "Kyrgyz som": {
+    "zh": {
+      "name": "吉尔吉斯斯坦索姆",
+      "country": "吉尔吉斯斯坦"
+    },
+    "id": {
+      "name": "Som Kirgistan",
+      "country": "Kirgistan"
+    },
+    "ms": {
+      "name": "Som Kyrgyzstan",
+      "country": "Kyrgyzstan"
+    },
+    "pt-br": {
+      "name": "Som quirguiz",
+      "country": "Quirguistão"
+    }
+  },
+  "Cambodian riel": {
+    "zh": {
+      "name": "柬埔寨瑞尔",
+      "country": "柬埔寨"
+    },
+    "id": {
+      "name": "Riel Kamboja",
+      "country": "Kamboja"
+    },
+    "ms": {
+      "name": "Riel Kemboja",
+      "country": "Kemboja"
+    },
+    "pt-br": {
+      "name": "Riel cambojano",
+      "country": "Camboja"
+    }
+  },
+  "Comorian franc": {
+    "zh": {
+      "name": "科摩罗法郎",
+      "country": "科摩罗"
+    },
+    "id": {
+      "name": "Franc Komoro",
+      "country": "Komoro"
+    },
+    "ms": {
+      "name": "Franc Comoros",
+      "country": "Comoros"
+    },
+    "pt-br": {
+      "name": "Franco comoriano",
+      "country": "Comores"
+    }
+  },
+  "North Korean won": {
+    "zh": {
+      "name": "朝鲜圆",
+      "country": "朝鲜"
+    },
+    "id": {
+      "name": "Won Korea Utara",
+      "country": "Korea Utara"
+    },
+    "ms": {
+      "name": "Won Korea Utara",
+      "country": "Korea Utara"
+    },
+    "pt-br": {
+      "name": "Won norte-coreano",
+      "country": "Coreia do Norte"
+    }
+  },
+  "South Korean won": {
+    "zh": {
+      "name": "韩元",
+      "country": "韩国"
+    },
+    "id": {
+      "name": "Won Korea Selatan",
+      "country": "Korea Selatan"
+    },
+    "ms": {
+      "name": "Won Korea Selatan",
+      "country": "Korea Selatan"
+    },
+    "pt-br": {
+      "name": "Won sul-coreano",
+      "country": "Coreia do Sul"
+    }
+  },
+  "Kuwaiti dinar": {
+    "zh": {
+      "name": "科威特第纳尔",
+      "country": "科威特"
+    },
+    "id": {
+      "name": "Dinar Kuwait",
+      "country": "Kuwait"
+    },
+    "ms": {
+      "name": "Dinar Kuwait",
+      "country": "Kuwait"
+    },
+    "pt-br": {
+      "name": "Dinar kuwaitiano",
+      "country": "Kuwait"
+    }
+  },
+  "Cayman Islands dollar": {
+    "zh": {
+      "name": "开曼群岛元",
+      "country": "开曼群岛"
+    },
+    "id": {
+      "name": "Dolar Kepulauan Cayman",
+      "country": "Kepulauan Cayman"
+    },
+    "ms": {
+      "name": "Dolar Kepulauan Cayman",
+      "country": "Kepulauan Cayman"
+    },
+    "pt-br": {
+      "name": "Dólar das Ilhas Cayman",
+      "country": "Ilhas Cayman"
+    }
+  },
+  "Kazakhstani tenge": {
+    "zh": {
+      "name": "哈萨克斯坦坚戈",
+      "country": "哈萨克斯坦"
+    },
+    "id": {
+      "name": "Tenge Kazakhstan",
+      "country": "Kazakhstan"
+    },
+    "ms": {
+      "name": "Tenge Kazakhstan",
+      "country": "Kazakhstan"
+    },
+    "pt-br": {
+      "name": "Tenge cazaque",
+      "country": "Cazaquistão"
+    }
+  },
+  "Lao kip": {
+    "zh": {
+      "name": "老挝基普",
+      "country": "老挝"
+    },
+    "id": {
+      "name": "Kip Laos",
+      "country": "Laos"
+    },
+    "ms": {
+      "name": "Kip Laos",
+      "country": "Laos"
+    },
+    "pt-br": {
+      "name": "Kip laosiano",
+      "country": "Laos"
+    }
+  },
+  "Lebanese pound": {
+    "zh": {
+      "name": "黎巴嫩镑",
+      "country": "黎巴嫩"
+    },
+    "id": {
+      "name": "Pound Lebanon",
+      "country": "Lebanon"
+    },
+    "ms": {
+      "name": "Paun Lubnan",
+      "country": "Lubnan"
+    },
+    "pt-br": {
+      "name": "Libra libanesa",
+      "country": "Líbano"
+    }
+  },
+  "Sri Lankan rupee": {
+    "zh": {
+      "name": "斯里兰卡卢比",
+      "country": "斯里兰卡"
+    },
+    "id": {
+      "name": "Rupee Sri Lanka",
+      "country": "Sri Lanka"
+    },
+    "ms": {
+      "name": "Rupee Sri Lanka",
+      "country": "Sri Lanka"
+    },
+    "pt-br": {
+      "name": "Rupia do Sri Lanka",
+      "country": "Sri Lanka"
+    }
+  },
+  "Liberian dollar": {
+    "zh": {
+      "name": "利比里亚元",
+      "country": "利比里亚"
+    },
+    "id": {
+      "name": "Dolar Liberia",
+      "country": "Liberia"
+    },
+    "ms": {
+      "name": "Dolar Liberia",
+      "country": "Liberia"
+    },
+    "pt-br": {
+      "name": "Dólar liberiano",
+      "country": "Libéria"
+    }
+  },
+  "Lesotho loti": {
+    "zh": {
+      "name": "莱索托洛蒂",
+      "country": "莱索托"
+    },
+    "id": {
+      "name": "Loti Lesotho",
+      "country": "Lesotho"
+    },
+    "ms": {
+      "name": "Loti Lesotho",
+      "country": "Lesotho"
+    },
+    "pt-br": {
+      "name": "Loti do Lesoto",
+      "country": "Lesoto"
+    }
+  },
+  "Libyan dinar": {
+    "zh": {
+      "name": "利比亚第纳尔",
+      "country": "利比亚"
+    },
+    "id": {
+      "name": "Dinar Libya",
+      "country": "Libya"
+    },
+    "ms": {
+      "name": "Dinar Libya",
+      "country": "Libya"
+    },
+    "pt-br": {
+      "name": "Dinar líbio",
+      "country": "Líbia"
+    }
+  },
+  "Moroccan dirham": {
+    "zh": {
+      "name": "摩洛哥迪拉姆",
+      "country": "摩洛哥"
+    },
+    "id": {
+      "name": "Dirham Maroko",
+      "country": "Maroko"
+    },
+    "ms": {
+      "name": "Dirham Maghribi",
+      "country": "Maghribi"
+    },
+    "pt-br": {
+      "name": "Dirham marroquino",
+      "country": "Marrocos"
+    }
+  },
+  "Moldovan leu": {
+    "zh": {
+      "name": "摩尔多瓦列伊",
+      "country": "摩尔多瓦"
+    },
+    "id": {
+      "name": "Leu Moldova",
+      "country": "Moldova"
+    },
+    "ms": {
+      "name": "Leu Moldova",
+      "country": "Moldova"
+    },
+    "pt-br": {
+      "name": "Leu moldávio",
+      "country": "Moldávia"
+    }
+  },
+  "Malagasy ariary": {
+    "zh": {
+      "name": "马达加斯加阿里亚里",
+      "country": "马达加斯加"
+    },
+    "id": {
+      "name": "Ariary Madagaskar",
+      "country": "Madagaskar"
+    },
+    "ms": {
+      "name": "Ariary Madagascar",
+      "country": "Madagascar"
+    },
+    "pt-br": {
+      "name": "Ariary malgaxe",
+      "country": "Madagáscar"
+    }
+  },
+  "Macedonian denar": {
+    "zh": {
+      "name": "马其顿第纳尔",
+      "country": "北马其顿"
+    },
+    "id": {
+      "name": "Denar Makedonia",
+      "country": "Makedonia Utara"
+    },
+    "ms": {
+      "name": "Denar Macedonia",
+      "country": "Macedonia Utara"
+    },
+    "pt-br": {
+      "name": "Denar macedônio",
+      "country": "Macedônia do Norte"
+    }
+  },
+  "Burmese kyat": {
+    "zh": {
+      "name": "缅甸元",
+      "country": "缅甸"
+    },
+    "id": {
+      "name": "Kyat Myanmar",
+      "country": "Myanmar"
+    },
+    "ms": {
+      "name": "Kyat Myanmar",
+      "country": "Myanmar"
+    },
+    "pt-br": {
+      "name": "Kyat birmanês",
+      "country": "Myanmar"
+    }
+  },
+  "Mongolian tögrög": {
+    "zh": {
+      "name": "蒙古图格里克",
+      "country": "蒙古"
+    },
+    "id": {
+      "name": "Tugrik Mongolia",
+      "country": "Mongolia"
+    },
+    "ms": {
+      "name": "Tugrik Mongolia",
+      "country": "Mongolia"
+    },
+    "pt-br": {
+      "name": "Tugrik mongol",
+      "country": "Mongólia"
+    }
+  },
+  "Macanese pataca": {
+    "zh": {
+      "name": "澳门元",
+      "country": "澳门"
+    },
+    "id": {
+      "name": "Pataca Makau",
+      "country": "Makau"
+    },
+    "ms": {
+      "name": "Pataca Macau",
+      "country": "Macau"
+    },
+    "pt-br": {
+      "name": "Pataca de Macau",
+      "country": "Macau"
+    }
+  },
+  "Mauritanian ouguiya": {
+    "zh": {
+      "name": "毛里塔尼亚乌吉亚",
+      "country": "毛里塔尼亚"
+    },
+    "id": {
+      "name": "Ouguiya Mauritania",
+      "country": "Mauritania"
+    },
+    "ms": {
+      "name": "Ouguiya Mauritania",
+      "country": "Mauritania"
+    },
+    "pt-br": {
+      "name": "Ouguiya mauritana",
+      "country": "Mauritânia"
+    }
+  },
+  "Mauritian rupee": {
+    "zh": {
+      "name": "毛里求斯卢比",
+      "country": "毛里求斯"
+    },
+    "id": {
+      "name": "Rupee Mauritius",
+      "country": "Mauritius"
+    },
+    "ms": {
+      "name": "Rupee Mauritius",
+      "country": "Mauritius"
+    },
+    "pt-br": {
+      "name": "Rupia mauriciana",
+      "country": "Maurício"
+    }
+  },
+  "Maldivian rufiyaa": {
+    "zh": {
+      "name": "马尔代夫拉菲亚",
+      "country": "马尔代夫"
+    },
+    "id": {
+      "name": "Rufiyaa Maladewa",
+      "country": "Maladewa"
+    },
+    "ms": {
+      "name": "Rufiyaa Maldives",
+      "country": "Maldives"
+    },
+    "pt-br": {
+      "name": "Rupia das Maldivas",
+      "country": "Maldivas"
+    }
+  },
+  "Malawian kwacha": {
+    "zh": {
+      "name": "马拉维克瓦查",
+      "country": "马拉维"
+    },
+    "id": {
+      "name": "Kwacha Malawi",
+      "country": "Malawi"
+    },
+    "ms": {
+      "name": "Kwacha Malawi",
+      "country": "Malawi"
+    },
+    "pt-br": {
+      "name": "Kwacha do Malawi",
+      "country": "Malawi"
+    }
+  },
+  "Mexican peso": {
+    "zh": {
+      "name": "墨西哥比索",
+      "country": "墨西哥"
+    },
+    "id": {
+      "name": "Peso Meksiko",
+      "country": "Meksiko"
+    },
+    "ms": {
+      "name": "Peso Mexico",
+      "country": "Mexico"
+    },
+    "pt-br": {
+      "name": "Peso mexicano",
+      "country": "México"
+    }
+  },
+  "Malaysian ringgit": {
+    "zh": {
+      "name": "马来西亚林吉特",
+      "country": "马来西亚"
+    },
+    "id": {
+      "name": "Ringgit Malaysia",
+      "country": "Malaysia"
+    },
+    "ms": {
+      "name": "Ringgit Malaysia",
+      "country": "Malaysia"
+    },
+    "pt-br": {
+      "name": "Ringgit malaio",
+      "country": "Malásia"
+    }
+  },
+  "Mozambican metical": {
+    "zh": {
+      "name": "莫桑比克梅蒂卡尔",
+      "country": "莫桑比克"
+    },
+    "id": {
+      "name": "Metical Mozambik",
+      "country": "Mozambik"
+    },
+    "ms": {
+      "name": "Metical Mozambique",
+      "country": "Mozambique"
+    },
+    "pt-br": {
+      "name": "Metical moçambicano",
+      "country": "Moçambique"
+    }
+  },
+  "Namibian dollar": {
+    "zh": {
+      "name": "纳米比亚元",
+      "country": "纳米比亚"
+    },
+    "id": {
+      "name": "Dolar Namibia",
+      "country": "Namibia"
+    },
+    "ms": {
+      "name": "Dolar Namibia",
+      "country": "Namibia"
+    },
+    "pt-br": {
+      "name": "Dólar namibiano",
+      "country": "Namíbia"
+    }
+  },
+  "Nigerian naira": {
+    "zh": {
+      "name": "尼日利亚奈拉",
+      "country": "尼日利亚"
+    },
+    "id": {
+      "name": "Naira Nigeria",
+      "country": "Nigeria"
+    },
+    "ms": {
+      "name": "Naira Nigeria",
+      "country": "Nigeria"
+    },
+    "pt-br": {
+      "name": "Naira nigeriana",
+      "country": "Nigéria"
+    }
+  },
+  "Nicaraguan córdoba": {
+    "zh": {
+      "name": "尼加拉瓜科多巴",
+      "country": "尼加拉瓜"
+    },
+    "id": {
+      "name": "Córdoba Nikaragua",
+      "country": "Nikaragua"
+    },
+    "ms": {
+      "name": "Córdoba Nicaragua",
+      "country": "Nicaragua"
+    },
+    "pt-br": {
+      "name": "Córdoba nicaraguense",
+      "country": "Nicarágua"
+    }
+  },
+  "Norwegian krone": {
+    "zh": {
+      "name": "挪威克朗",
+      "country": "挪威"
+    },
+    "id": {
+      "name": "Krone Norwegia",
+      "country": "Norwegia"
+    },
+    "ms": {
+      "name": "Krone Norway",
+      "country": "Norway"
+    },
+    "pt-br": {
+      "name": "Coroa norueguesa",
+      "country": "Noruega"
+    }
+  },
+  "Nepalese rupee": {
+    "zh": {
+      "name": "尼泊尔卢比",
+      "country": "尼泊尔"
+    },
+    "id": {
+      "name": "Rupee Nepal",
+      "country": "Nepal"
+    },
+    "ms": {
+      "name": "Rupee Nepal",
+      "country": "Nepal"
+    },
+    "pt-br": {
+      "name": "Rupia nepalesa",
+      "country": "Nepal"
+    }
+  },
+  "New Zealand dollar": {
+    "zh": {
+      "name": "新西兰元",
+      "country": "新西兰"
+    },
+    "id": {
+      "name": "Dolar Selandia Baru",
+      "country": "Selandia Baru"
+    },
+    "ms": {
+      "name": "Dolar New Zealand",
+      "country": "New Zealand"
+    },
+    "pt-br": {
+      "name": "Dólar neozelandês",
+      "country": "Nova Zelândia"
+    }
+  },
+  "Omani rial": {
+    "zh": {
+      "name": "阿曼里亚尔",
+      "country": "阿曼"
+    },
+    "id": {
+      "name": "Rial Oman",
+      "country": "Oman"
+    },
+    "ms": {
+      "name": "Rial Oman",
+      "country": "Oman"
+    },
+    "pt-br": {
+      "name": "Rial omanense",
+      "country": "Omã"
+    }
+  },
+  "Panamanian balboa": {
+    "zh": {
+      "name": "巴拿马巴波亚",
+      "country": "巴拿马"
+    },
+    "id": {
+      "name": "Balboa Panama",
+      "country": "Panama"
+    },
+    "ms": {
+      "name": "Balboa Panama",
+      "country": "Panama"
+    },
+    "pt-br": {
+      "name": "Balboa panamenho",
+      "country": "Panamá"
+    }
+  },
+  "Peruvian sol": {
+    "zh": {
+      "name": "秘鲁索尔",
+      "country": "秘鲁"
+    },
+    "id": {
+      "name": "Sol Peru",
+      "country": "Peru"
+    },
+    "ms": {
+      "name": "Sol Peru",
+      "country": "Peru"
+    },
+    "pt-br": {
+      "name": "Sol peruano",
+      "country": "Peru"
+    }
+  },
+  "Papua New Guinean kina": {
+    "zh": {
+      "name": "巴布亚新几内亚基那",
+      "country": "巴布亚新几内亚"
+    },
+    "id": {
+      "name": "Kina Papua Nugini",
+      "country": "Papua Nugini"
+    },
+    "ms": {
+      "name": "Kina Papua New Guinea",
+      "country": "Papua New Guinea"
+    },
+    "pt-br": {
+      "name": "Kina papuásia",
+      "country": "Papua Nova Guiné"
+    }
+  },
+  "Philippine peso": {
+    "zh": {
+      "name": "菲律宾比索",
+      "country": "菲律宾"
+    },
+    "id": {
+      "name": "Peso Filipina",
+      "country": "Filipina"
+    },
+    "ms": {
+      "name": "Peso Filipina",
+      "country": "Filipina"
+    },
+    "pt-br": {
+      "name": "Peso filipino",
+      "country": "Filipinas"
+    }
+  },
+  "Pakistani rupee": {
+    "zh": {
+      "name": "巴基斯坦卢比",
+      "country": "巴基斯坦"
+    },
+    "id": {
+      "name": "Rupee Pakistan",
+      "country": "Pakistan"
+    },
+    "ms": {
+      "name": "Rupee Pakistan",
+      "country": "Pakistan"
+    },
+    "pt-br": {
+      "name": "Rupia paquistanesa",
+      "country": "Paquistão"
+    }
+  },
+  "Polish złoty": {
+    "zh": {
+      "name": "波兰兹罗提",
+      "country": "波兰"
+    },
+    "id": {
+      "name": "Złoty Polandia",
+      "country": "Polandia"
+    },
+    "ms": {
+      "name": "Złoty Poland",
+      "country": "Poland"
+    },
+    "pt-br": {
+      "name": "Złoty polonês",
+      "country": "Polônia"
+    }
+  },
+  "Paraguayan guaraní": {
+    "zh": {
+      "name": "巴拉圭瓜拉尼",
+      "country": "巴拉圭"
+    },
+    "id": {
+      "name": "Guaraní Paraguay",
+      "country": "Paraguay"
+    },
+    "ms": {
+      "name": "Guaraní Paraguay",
+      "country": "Paraguay"
+    },
+    "pt-br": {
+      "name": "Guarani paraguaio",
+      "country": "Paraguai"
+    }
+  },
+  "Qatari riyal": {
+    "zh": {
+      "name": "卡塔尔里亚尔",
+      "country": "卡塔尔"
+    },
+    "id": {
+      "name": "Riyal Qatar",
+      "country": "Qatar"
+    },
+    "ms": {
+      "name": "Riyal Qatar",
+      "country": "Qatar"
+    },
+    "pt-br": {
+      "name": "Rial catariano",
+      "country": "Catar"
+    }
+  },
+  "Romanian leu": {
+    "zh": {
+      "name": "罗马尼亚列伊",
+      "country": "罗马尼亚"
+    },
+    "id": {
+      "name": "Leu Rumania",
+      "country": "Rumania"
+    },
+    "ms": {
+      "name": "Leu Romania",
+      "country": "Romania"
+    },
+    "pt-br": {
+      "name": "Leu romeno",
+      "country": "Romênia"
+    }
+  },
+  "Serbian dinar": {
+    "zh": {
+      "name": "塞尔维亚第纳尔",
+      "country": "塞尔维亚"
+    },
+    "id": {
+      "name": "Dinar Serbia",
+      "country": "Serbia"
+    },
+    "ms": {
+      "name": "Dinar Serbia",
+      "country": "Serbia"
+    },
+    "pt-br": {
+      "name": "Dinar sérvio",
+      "country": "Sérvia"
+    }
+  },
+  "Russian ruble": {
+    "zh": {
+      "name": "俄罗斯卢布",
+      "country": "俄罗斯"
+    },
+    "id": {
+      "name": "Rubel Rusia",
+      "country": "Rusia"
+    },
+    "ms": {
+      "name": "Ruble Rusia",
+      "country": "Rusia"
+    },
+    "pt-br": {
+      "name": "Rublo russo",
+      "country": "Rússia"
+    }
+  },
+  "Rwandan franc": {
+    "zh": {
+      "name": "卢旺达法郎",
+      "country": "卢旺达"
+    },
+    "id": {
+      "name": "Franc Rwanda",
+      "country": "Rwanda"
+    },
+    "ms": {
+      "name": "Franc Rwanda",
+      "country": "Rwanda"
+    },
+    "pt-br": {
+      "name": "Franco ruandês",
+      "country": "Ruanda"
+    }
+  },
+  "Saudi riyal": {
+    "zh": {
+      "name": "沙特里亚尔",
+      "country": "沙特阿拉伯"
+    },
+    "id": {
+      "name": "Riyal Arab Saudi",
+      "country": "Arab Saudi"
+    },
+    "ms": {
+      "name": "Riyal Arab Saudi",
+      "country": "Arab Saudi"
+    },
+    "pt-br": {
+      "name": "Rial saudita",
+      "country": "Arábia Saudita"
+    }
+  },
+  "Solomon Islands dollar": {
+    "zh": {
+      "name": "所罗门群岛元",
+      "country": "所罗门群岛"
+    },
+    "id": {
+      "name": "Dolar Kepulauan Solomon",
+      "country": "Kepulauan Solomon"
+    },
+    "ms": {
+      "name": "Dolar Kepulauan Solomon",
+      "country": "Kepulauan Solomon"
+    },
+    "pt-br": {
+      "name": "Dólar das Ilhas Salomão",
+      "country": "Ilhas Salomão"
+    }
+  },
+  "Seychellois rupee": {
+    "zh": {
+      "name": "塞舌尔卢比",
+      "country": "塞舌尔"
+    },
+    "id": {
+      "name": "Rupee Seychelles",
+      "country": "Seychelles"
+    },
+    "ms": {
+      "name": "Rupee Seychelles",
+      "country": "Seychelles"
+    },
+    "pt-br": {
+      "name": "Rupia das Seychelles",
+      "country": "Seychelles"
+    }
+  },
+  "Sudanese pound": {
+    "zh": {
+      "name": "苏丹镑",
+      "country": "苏丹"
+    },
+    "id": {
+      "name": "Pound Sudan",
+      "country": "Sudan"
+    },
+    "ms": {
+      "name": "Paun Sudan",
+      "country": "Sudan"
+    },
+    "pt-br": {
+      "name": "Libra sudanesa",
+      "country": "Sudão"
+    }
+  },
+  "Swedish krona": {
+    "zh": {
+      "name": "瑞典克朗",
+      "country": "瑞典"
+    },
+    "id": {
+      "name": "Krona Swedia",
+      "country": "Swedia"
+    },
+    "ms": {
+      "name": "Krona Sweden",
+      "country": "Sweden"
+    },
+    "pt-br": {
+      "name": "Coroa sueca",
+      "country": "Suécia"
+    }
+  },
+  "Singapore dollar": {
+    "zh": {
+      "name": "新加坡元",
+      "country": "新加坡"
+    },
+    "id": {
+      "name": "Dolar Singapura",
+      "country": "Singapura"
+    },
+    "ms": {
+      "name": "Dolar Singapura",
+      "country": "Singapura"
+    },
+    "pt-br": {
+      "name": "Dólar de Singapura",
+      "country": "Singapura"
+    }
+  },
+  "Saint Helena pound": {
+    "zh": {
+      "name": "圣赫勒拿镑",
+      "country": "圣赫勒拿"
+    },
+    "id": {
+      "name": "Pound Saint Helena",
+      "country": "Saint Helena"
+    },
+    "ms": {
+      "name": "Paun Saint Helena",
+      "country": "Saint Helena"
+    },
+    "pt-br": {
+      "name": "Libra de Santa Helena",
+      "country": "Santa Helena"
+    }
+  },
+  "Sierra Leonean leone": {
+    "zh": {
+      "name": "塞拉利昂利昂",
+      "country": "塞拉利昂"
+    },
+    "id": {
+      "name": "Leone Sierra Leone",
+      "country": "Sierra Leone"
+    },
+    "ms": {
+      "name": "Leone Sierra Leone",
+      "country": "Sierra Leone"
+    },
+    "pt-br": {
+      "name": "Leone de Serra Leoa",
+      "country": "Serra Leoa"
+    }
+  },
+  "Somali shilling": {
+    "zh": {
+      "name": "索马里先令",
+      "country": "索马里"
+    },
+    "id": {
+      "name": "Shilling Somalia",
+      "country": "Somalia"
+    },
+    "ms": {
+      "name": "Shilling Somalia",
+      "country": "Somalia"
+    },
+    "pt-br": {
+      "name": "Xelim somalis",
+      "country": "Somália"
+    }
+  },
+  "Surinamese dollar": {
+    "zh": {
+      "name": "苏里南元",
+      "country": "苏里南"
+    },
+    "id": {
+      "name": "Dolar Suriname",
+      "country": "Suriname"
+    },
+    "ms": {
+      "name": "Dolar Suriname",
+      "country": "Suriname"
+    },
+    "pt-br": {
+      "name": "Dólar do Suriname",
+      "country": "Suriname"
+    }
+  },
+  "South Sudanese pound": {
+    "zh": {
+      "name": "南苏丹镑",
+      "country": "南苏丹"
+    },
+    "id": {
+      "name": "Pound Sudan Selatan",
+      "country": "Sudan Selatan"
+    },
+    "ms": {
+      "name": "Paun Sudan Selatan",
+      "country": "Sudan Selatan"
+    },
+    "pt-br": {
+      "name": "Libra sul-sudanesa",
+      "country": "Sudão do Sul"
+    }
+  },
+  "São Tomé and Príncipe dobra": {
+    "zh": {
+      "name": "圣多美和普林西比多布拉",
+      "country": "圣多美和普林西比"
+    },
+    "id": {
+      "name": "Dobra Sao Tome dan Principe",
+      "country": "Sao Tome dan Principe"
+    },
+    "ms": {
+      "name": "Dobra Sao Tome dan Principe",
+      "country": "Sao Tome dan Principe"
+    },
+    "pt-br": {
+      "name": "Dobra de São Tomé e Príncipe",
+      "country": "São Tomé e Príncipe"
+    }
+  },
+  "Syrian pound": {
+    "zh": {
+      "name": "叙利亚镑",
+      "country": "叙利亚"
+    },
+    "id": {
+      "name": "Pound Suriah",
+      "country": "Suriah"
+    },
+    "ms": {
+      "name": "Paun Syria",
+      "country": "Syria"
+    },
+    "pt-br": {
+      "name": "Libra síria",
+      "country": "Síria"
+    }
+  },
+  "Swazi lilangeni": {
+    "zh": {
+      "name": "斯威士兰兰吉尼",
+      "country": "斯威士兰"
+    },
+    "id": {
+      "name": "Lilangeni Eswatini",
+      "country": "Eswatini"
+    },
+    "ms": {
+      "name": "Lilangeni Eswatini",
+      "country": "Eswatini"
+    },
+    "pt-br": {
+      "name": "Lilangeni suazi",
+      "country": "Eswatini"
+    }
+  },
+  "Thai baht": {
+    "zh": {
+      "name": "泰铢",
+      "country": "泰国"
+    },
+    "id": {
+      "name": "Baht Thailand",
+      "country": "Thailand"
+    },
+    "ms": {
+      "name": "Baht Thailand",
+      "country": "Thailand"
+    },
+    "pt-br": {
+      "name": "Baht tailandês",
+      "country": "Tailândia"
+    }
+  },
+  "Tajikistani somoni": {
+    "zh": {
+      "name": "塔吉克斯坦索莫尼",
+      "country": "塔吉克斯坦"
+    },
+    "id": {
+      "name": "Somoni Tajikistan",
+      "country": "Tajikistan"
+    },
+    "ms": {
+      "name": "Somoni Tajikistan",
+      "country": "Tajikistan"
+    },
+    "pt-br": {
+      "name": "Somoni tadjique",
+      "country": "Tajiquistão"
+    }
+  },
+  "Turkmenistani manat": {
+    "zh": {
+      "name": "土库曼斯坦马纳特",
+      "country": "土库曼斯坦"
+    },
+    "id": {
+      "name": "Manat Turkmenistan",
+      "country": "Turkmenistan"
+    },
+    "ms": {
+      "name": "Manat Turkmenistan",
+      "country": "Turkmenistan"
+    },
+    "pt-br": {
+      "name": "Manat turcomano",
+      "country": "Turcomenistão"
+    }
+  },
+  "Tunisian dinar": {
+    "zh": {
+      "name": "突尼斯第纳尔",
+      "country": "突尼斯"
+    },
+    "id": {
+      "name": "Dinar Tunisia",
+      "country": "Tunisia"
+    },
+    "ms": {
+      "name": "Dinar Tunisia",
+      "country": "Tunisia"
+    },
+    "pt-br": {
+      "name": "Dinar tunisiano",
+      "country": "Tunísia"
+    }
+  },
+  "Tongan paʻanga": {
+    "zh": {
+      "name": "汤加潘加",
+      "country": "汤加"
+    },
+    "id": {
+      "name": "Paʻanga Tonga",
+      "country": "Tonga"
+    },
+    "ms": {
+      "name": "Paʻanga Tonga",
+      "country": "Tonga"
+    },
+    "pt-br": {
+      "name": "Pa'anga tonganesa",
+      "country": "Tonga"
+    }
+  },
+  "Turkish lira": {
+    "zh": {
+      "name": "土耳其里拉",
+      "country": "土耳其"
+    },
+    "id": {
+      "name": "Lira Turki",
+      "country": "Turki"
+    },
+    "ms": {
+      "name": "Lira Turki",
+      "country": "Turki"
+    },
+    "pt-br": {
+      "name": "Lira turca",
+      "country": "Turquia"
+    }
+  },
+  "Trinidad and Tobago dollar": {
+    "zh": {
+      "name": "特立尼达和多巴哥元",
+      "country": "特立尼达和多巴哥"
+    },
+    "id": {
+      "name": "Dolar Trinidad dan Tobago",
+      "country": "Trinidad dan Tobago"
+    },
+    "ms": {
+      "name": "Dolar Trinidad dan Tobago",
+      "country": "Trinidad dan Tobago"
+    },
+    "pt-br": {
+      "name": "Dólar de Trinidad e Tobago",
+      "country": "Trinidad e Tobago"
+    }
+  },
+  "New Taiwan dollar": {
+    "zh": {
+      "name": "新台币",
+      "country": "台湾"
+    },
+    "id": {
+      "name": "Dolar Taiwan Baru",
+      "country": "Taiwan"
+    },
+    "ms": {
+      "name": "Dolar Taiwan Baru",
+      "country": "Taiwan"
+    },
+    "pt-br": {
+      "name": "Novo dólar taiwanês",
+      "country": "Taiwan"
+    }
+  },
+  "Tanzanian shilling": {
+    "zh": {
+      "name": "坦桑尼亚先令",
+      "country": "坦桑尼亚"
+    },
+    "id": {
+      "name": "Shilling Tanzania",
+      "country": "Tanzania"
+    },
+    "ms": {
+      "name": "Shilling Tanzania",
+      "country": "Tanzania"
+    },
+    "pt-br": {
+      "name": "Xelim tanzaniano",
+      "country": "Tanzânia"
+    }
+  },
+  "Ukrainian hryvnia": {
+    "zh": {
+      "name": "乌克兰格里夫纳",
+      "country": "乌克兰"
+    },
+    "id": {
+      "name": "Hryvnia Ukraina",
+      "country": "Ukraina"
+    },
+    "ms": {
+      "name": "Hryvnia Ukraine",
+      "country": "Ukraine"
+    },
+    "pt-br": {
+      "name": "Hryvnia ucraniano",
+      "country": "Ucrânia"
+    }
+  },
+  "Ugandan shilling": {
+    "zh": {
+      "name": "乌干达先令",
+      "country": "乌干达"
+    },
+    "id": {
+      "name": "Shilling Uganda",
+      "country": "Uganda"
+    },
+    "ms": {
+      "name": "Shilling Uganda",
+      "country": "Uganda"
+    },
+    "pt-br": {
+      "name": "Xelim ugandense",
+      "country": "Uganda"
+    }
+  },
+  "United States dollar": {
+    "zh": {
+      "name": "美元",
+      "country": "美国"
+    },
+    "id": {
+      "name": "Dolar Amerika Serikat",
+      "country": "Amerika Serikat"
+    },
+    "ms": {
+      "name": "Dolar AS",
+      "country": "Amerika Syarikat"
+    },
+    "pt-br": {
+      "name": "Dólar americano",
+      "country": "Estados Unidos"
+    }
+  },
+  "Uruguayan peso": {
+    "zh": {
+      "name": "乌拉圭比索",
+      "country": "乌拉圭"
+    },
+    "id": {
+      "name": "Peso Uruguay",
+      "country": "Uruguay"
+    },
+    "ms": {
+      "name": "Peso Uruguay",
+      "country": "Uruguay"
+    },
+    "pt-br": {
+      "name": "Peso uruguaio",
+      "country": "Uruguai"
+    }
+  },
+  "Uzbekistani sum": {
+    "zh": {
+      "name": "乌兹别克斯坦苏姆",
+      "country": "乌兹别克斯坦"
+    },
+    "id": {
+      "name": "Som Uzbekistan",
+      "country": "Uzbekistan"
+    },
+    "ms": {
+      "name": "Som Uzbekistan",
+      "country": "Uzbekistan"
+    },
+    "pt-br": {
+      "name": "Som uzbeque",
+      "country": "Uzbequistão"
+    }
+  },
+  "Venezuelan sovereign bolívar": {
+    "zh": {
+      "name": "委内瑞拉玻利瓦尔",
+      "country": "委内瑞拉"
+    },
+    "id": {
+      "name": "Bolívar Venezuela",
+      "country": "Venezuela"
+    },
+    "ms": {
+      "name": "Bolívar Venezuela",
+      "country": "Venezuela"
+    },
+    "pt-br": {
+      "name": "Bolívar soberano",
+      "country": "Venezuela"
+    }
+  },
+  "Vietnamese đồng": {
+    "zh": {
+      "name": "越南盾",
+      "country": "越南"
+    },
+    "id": {
+      "name": "Dong Vietnam",
+      "country": "Vietnam"
+    },
+    "ms": {
+      "name": "Dong Vietnam",
+      "country": "Vietnam"
+    },
+    "pt-br": {
+      "name": "Dong vietnamita",
+      "country": "Vietnã"
+    }
+  },
+  "Vanuatu vatu": {
+    "zh": {
+      "name": "瓦努阿图瓦图",
+      "country": "瓦努阿图"
+    },
+    "id": {
+      "name": "Vatu Vanuatu",
+      "country": "Vanuatu"
+    },
+    "ms": {
+      "name": "Vatu Vanuatu",
+      "country": "Vanuatu"
+    },
+    "pt-br": {
+      "name": "Vatu vanuatuense",
+      "country": "Vanuatu"
+    }
+  },
+  "Samoan tālā": {
+    "zh": {
+      "name": "萨摩亚塔拉",
+      "country": "萨摩亚"
+    },
+    "id": {
+      "name": "Tālā Samoa",
+      "country": "Samoa"
+    },
+    "ms": {
+      "name": "Tālā Samoa",
+      "country": "Samoa"
+    },
+    "pt-br": {
+      "name": "Tala samoano",
+      "country": "Samoa"
+    }
+  },
+  "Central African CFA franc": {
+    "zh": {
+      "name": "中非金融合作法郎",
+      "country": "中非共和国"
+    },
+    "id": {
+      "name": "Franc CFA Afrika Tengah",
+      "country": "Republik Afrika Tengah"
+    },
+    "ms": {
+      "name": "Franc CFA Afrika Tengah",
+      "country": "Republik Afrika Tengah"
+    },
+    "pt-br": {
+      "name": "Franco CFA central",
+      "country": "República Centro-Africana"
+    }
+  },
+  "Eastern Caribbean dollar": {
+    "zh": {
+      "name": "东加勒比元",
+      "country": "圣基茨和尼维斯"
+    },
+    "id": {
+      "name": "Dolar Karibia Timur",
+      "country": "Saint Kitts dan Nevis"
+    },
+    "ms": {
+      "name": "Dolar Caribbean Timur",
+      "country": "Saint Kitts dan Nevis"
+    },
+    "pt-br": {
+      "name": "Dólar do Caribe Oriental",
+      "country": "São Cristóvão e Nevis"
+    }
+  },
+  "Caribbean guilder": {
+    "zh": {
+      "name": "加勒比盾",
+      "country": "库拉索和圣马丁"
+    },
+    "id": {
+      "name": "Guilder Karibia",
+      "country": "Curaçao dan Sint Maarten"
+    },
+    "ms": {
+      "name": "Guilder Caribbean",
+      "country": "Curaçao dan Sint Maarten"
+    },
+    "pt-br": {
+      "name": "Florim do Caribe",
+      "country": "Curaçao e Sint Maarten"
+    }
+  },
+  "West African CFA franc": {
+    "zh": {
+      "name": "西非金融合作法郎",
+      "country": "塞内加尔"
+    },
+    "id": {
+      "name": "Franc CFA Afrika Barat",
+      "country": "Senegal"
+    },
+    "ms": {
+      "name": "Franc CFA Afrika Barat",
+      "country": "Senegal"
+    },
+    "pt-br": {
+      "name": "Franco CFA ocidental",
+      "country": "Senegal"
+    }
+  },
+  "CFP franc": {
+    "zh": {
+      "name": "太平洋法郎",
+      "country": "法属波利尼西亚"
+    },
+    "id": {
+      "name": "Franc CFP",
+      "country": "Polinesia Prancis"
+    },
+    "ms": {
+      "name": "Franc CFP",
+      "country": "Polinesia Perancis"
+    },
+    "pt-br": {
+      "name": "Franco CFP",
+      "country": "Polinésia Francesa"
+    }
+  },
+  "Yemeni rial": {
+    "zh": {
+      "name": "也门里亚尔",
+      "country": "也门"
+    },
+    "id": {
+      "name": "Rial Yaman",
+      "country": "Yaman"
+    },
+    "ms": {
+      "name": "Rial Yaman",
+      "country": "Yaman"
+    },
+    "pt-br": {
+      "name": "Rial iemenita",
+      "country": "Iêmen"
+    }
+  },
+  "South African rand": {
+    "zh": {
+      "name": "南非兰特",
+      "country": "南非"
+    },
+    "id": {
+      "name": "Rand Afrika Selatan",
+      "country": "Afrika Selatan"
+    },
+    "ms": {
+      "name": "Rand Afrika Selatan",
+      "country": "Afrika Selatan"
+    },
+    "pt-br": {
+      "name": "Rand sul-africano",
+      "country": "África do Sul"
+    }
+  },
+  "Zambian kwacha": {
+    "zh": {
+      "name": "赞比亚克瓦查",
+      "country": "赞比亚"
+    },
+    "id": {
+      "name": "Kwacha Zambia",
+      "country": "Zambia"
+    },
+    "ms": {
+      "name": "Kwacha Zambia",
+      "country": "Zambia"
+    },
+    "pt-br": {
+      "name": "Kwacha zambiano",
+      "country": "Zâmbia"
+    }
+  },
+  "Zimbabwe gold": {
+    "zh": {
+      "name": "津巴布韦黄金",
+      "country": "津巴布韦"
+    },
+    "id": {
+      "name": "Emas Zimbabwe",
+      "country": "Zimbabwe"
+    },
+    "ms": {
+      "name": "Emas Zimbabwe",
+      "country": "Zimbabwe"
+    },
+    "pt-br": {
+      "name": "Ouro do Zimbábue",
+      "country": "Zimbábue"
+    }
+  },
+  "Renminbi (Offshore)": {
+    "zh": {
+      "name": "离岸人民币",
+      "country": "中国"
+    },
+    "id": {
+      "name": "Yuan Tiongkok (Luat Negeri)",
+      "country": "Tiongkok"
+    },
+    "ms": {
+      "name": "Yuan China (Luar Pesisir)",
+      "country": "China"
+    },
+    "pt-br": {
+      "name": "Renminbi (offshore)",
+      "country": "China"
+    }
+  },
+  "Australian dollar": {
+    "zh": {
+      "name": "澳大利亚元",
+      "country": "澳大利亚"
+    },
+    "id": {
+      "name": "Dolar Australia",
+      "country": "Australia"
+    },
+    "ms": {
+      "name": "Dolar Australia",
+      "country": "Australia"
+    },
+    "pt-br": {
+      "name": "Dólar australiano",
+      "country": "Austrália"
+    }
+  }
+}

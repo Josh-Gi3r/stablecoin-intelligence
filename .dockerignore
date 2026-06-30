@@ -1,0 +1,91 @@
+# Version control + metadata
+.git
+.gitignore
+.gitkeep
+.gitattributes
+.githooks
+.github
+.gitlab-ci.yml
+
+# Dependencies + caches (rebuilt inside the image)
+node_modules
+**/node_modules
+.pnpm-store
+.cache
+.parcel-cache
+.rptc_cache
+.rts2_cache
+.npm
+.eslintcache
+*.tsbuildinfo
+
+# Build outputs (rebuilt inside the image)
+dist
+build
+.next
+.nuxt
+*.dist
+coverage
+.nyc_output
+
+# Secrets + env — never bake into an image
+.env
+.env.*
+!.env.example
+.env.local
+.env.*.local
+.project-config.json
+secrets.json
+*.secrets.json
+credentials.json
+*.credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+id_rsa
+id_dsa
+id_ed25519
+*.gpg
+*.asc
+.aws
+.netrc
+
+# Logs + runtime data
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log
+pids
+*.pid
+*.seed
+*.pid.lock
+*.bak
+*.tgz
+
+# Editor / OS clutter
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Project-specific scratch
+.manus
+.gstack
+archive
+todo.md
+.claude
+
+# Docker artifacts themselves — keep Dockerfile/compose visible to the builder
+# (Dockerfile is implicitly included, but docker-compose.yml + .dockerignore
+# should also remain in context for layered tooling)

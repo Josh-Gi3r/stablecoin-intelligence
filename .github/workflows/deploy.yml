@@ -1,0 +1,125 @@
+name: build-and-deploy
+
+# Build the production Docker image, push it to GHCR, then SSH into the VPS
+# and `docker compose pull && up`. Trigger: push to main.
+#
+# Runbook (secrets, server setup, rollback): .github/DEPLOY.md
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Prevent two deploys from racing. cancel-in-progress: false — if a new commit
+# lands mid-deploy, we let the current run finish (so the server is never left
+# half-pulled / half-up) and queue the new commit behind it.
+concurrency:
+  group: deploy-main
+  cancel-in-progress: false
+
+env:
+  IMAGE: ghcr.io/${{ github.repository }}
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Log in to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Derive image tags
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.IMAGE }}
+          tags: |
+            type=raw,value=latest,enable={{is_default_branch}}
+            type=ref,event=branch
+            type=sha,prefix=sha-,format=short
+
+      - name: Build and push
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ./Dockerfile
+          platforms: linux/amd64
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+          build-args: |
+            node_env=production
+            NEXT_PUBLIC_PRIVY_CLIENT_ID=${{ secrets.NEXT_PUBLIC_PRIVY_CLIENT_ID }}
+            NEXT_PUBLIC_VAPID_PUBLIC_KEY=${{ secrets.NEXT_PUBLIC_VAPID_PUBLIC_KEY }}
+            commit_sha=${{ github.sha }}
+
+  deploy:
+    needs: build-and-push
+    runs-on: self-hosted
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - name: Deploy over SSH
+        uses: appleboy/ssh-action@v1.2.0
+        env:
+          DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+          IMAGE: ${{ env.IMAGE }}
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USER }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          port: ${{ secrets.SSH_PORT || 22 }}
+          envs: DEPLOY_PATH,IMAGE
+          script_stop: true
+          command_timeout: 5m
+          proxy_timeout: 30s
+          debug: false
+          script: |
+            set -eu
+            cd "${DEPLOY_PATH:-/opt/stablecoinintel}"
+            echo "Deploying $IMAGE:latest on $(hostname)"
+            docker compose -f docker-compose.deploy.yml pull
+            docker compose -f docker-compose.deploy.yml up -d --remove-orphans
+
+            # Poll Docker's own healthcheck status (HEALTHCHECK in the
+            # Dockerfile) rather than curling an HTTP endpoint, so the
+            # /api/admin/* auth gate never enters the picture.
+            CONTAINER="$(docker compose -f docker-compose.deploy.yml ps -q app)"
+            if [ -z "$CONTAINER" ]; then
+              echo "No 'app' container after compose up - failing deploy."
+              exit 1
+            fi
+
+            echo "Watching container $CONTAINER for healthy (up to 3 min)..."
+            END_TS=$(( $(date +%s) + 180 ))
+            while [ "$(date +%s)" -lt "$END_TS" ]; do
+              HSTATUS="$(docker inspect -f '{{.State.Health.Status}}' "$CONTAINER" 2>/dev/null || echo gone)"
+              if [ "$HSTATUS" = "healthy" ]; then
+                echo "Container healthy!"
+                exit 0
+              fi
+              if [ "$HSTATUS" = "unhealthy" ]; then
+                echo "Container went unhealthy. Last 30 log lines:"
+                docker logs --tail=30 "$CONTAINER" || true
+                exit 1
+              fi
+              echo "  health=$HSTATUS, sleeping 5s..."
+              sleep 5
+            done
+
+            echo "Timed out after 3 min. Last 30 log lines:"
+            docker logs --tail=30 "$CONTAINER" || true
+            exit 1
+
+     

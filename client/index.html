@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Stablecoin Intelligence" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="U9DLLDSmWlN4mpN_bM-oZQbssn9KgydIjV2T3mkdG5Y" />
+
+    <!-- Primary Meta Tags -->
+    <title>Stablecoin Intelligence — Stablecoin News, Data &amp; Intelligence</title>
+    <meta name="title" content="Stablecoin Intelligence — Stablecoin News, Data &amp; Intelligence" />
+    <meta name="description" content="The living infotainment magazine for the stablecoin economy — news, prices, voices, and research, all in one place." />
+    <meta name="keywords" content="stablecoin news, stablecoin prices, USDT price, USDC price, stablecoin regulation 2026, PayFi, stablecoin market data" />
+    <meta name="author" content="Stablecoin Intelligence" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Stablecoin Intelligence" />
+    <meta property="og:title" content="Stablecoin Intelligence — Stablecoin News, Data &amp; Intelligence" />
+    <meta property="og:description" content="The living infotainment magazine for the stablecoin economy — news, prices, voices, and research, all in one place." />
+    <meta property="og:url" content="https://example.com" />
+    <meta property="og:image" content="https://example.com/og/stablecoinintel-preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@yourhandle" />
+    <meta name="twitter:creator" content="@yourhandle" />
+    <meta name="twitter:title" content="Stablecoin Intelligence — Stablecoin News, Data &amp; Intelligence" />
+    <meta name="twitter:description" content="The living infotainment magazine for the stablecoin economy — news, prices, voices, and research, all in one place." />
+    <meta name="twitter:image" content="https://example.com/og/stablecoinintel-preview.png" />    
+    <!-- Note: OG/Twitter tags above are static defaults; updateSEO() overrides them per page at runtime -->
+    
+    <!-- Additional SEO -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="googlebot-news" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="1 days" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <link rel="canonical" href="https://example.com" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdn.example.com" crossorigin />
+    <link rel="dns-prefetch" href="https://assets.coingecko.com" />
+    <!-- Non-blocking font load: media=print keeps it off the critical path; the
+         swap to media=all happens in main.tsx (no inline onload, so the CSP can
+         keep a strict script-src). -->
+    <link id="gfont" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" /></noscript>
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/icon-192.png" />
+  </head>
+
+  <body>
+    <!-- SEO: Pre-rendered content for crawlers and noscript environments -->
+    <noscript>
+      <div style="font-family:sans-serif;max-width:900px;margin:0 auto;padding:24px">
+        <h1>Stablecoin News &amp; Data | Stablecoin Intelligence</h1>
+        <p>Stablecoin Intelligence is the leading stablecoin news and intelligence platform. Track 450+ stablecoins in real time, follow breaking stablecoin regulation news, and access deep research on USDT, USDC, PayFi, and the future of digital payments.</p>
+        <h2>Latest Stablecoin News</h2>
+        <p>Breaking news on stablecoin regulation, USDT and USDC price movements, PayFi developments, and the GENIUS Act. Updated daily by the Stablecoin Intelligence Research team.</p>
+        <h2>Live Stablecoin Prices</h2>
+        <p>Real-time prices and market cap data for 450+ stablecoins including Tether (USDT), USD Coin (USDC), PYUSD, USDS, USDe, and hundreds more fiat-backed digital assets.</p>
+        <h2>Stablecoin Market Intelligence</h2>
+        <p>Deep research on stablecoin arbitrage opportunities, cross-chain yield, and institutional adoption. Stablecoin Intelligence tracks the full stablecoin ecosystem from regulation to real-world payments.</p>
+        <p><a href="/news">Read Stablecoin News</a> | <a href="/stablecoins">View Stablecoin Prices</a> | <a href="/knowledge">Stablecoin Research</a></p>
+      </div>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Font activation + analytics injection moved into main.tsx so index.html
+         has no inline <script> / onload — lets the server enforce a strict CSP. -->
+  </body>
+
+</html>

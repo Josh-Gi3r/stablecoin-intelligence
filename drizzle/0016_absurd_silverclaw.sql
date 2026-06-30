@@ -1,0 +1,1 @@
+ALTER TABLE `publicStablecoins` MODIFY COLUMN `regulatoryStatus` text;

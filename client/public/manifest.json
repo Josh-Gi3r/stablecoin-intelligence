@@ -1,0 +1,26 @@
+{
+  "name": "Stablecoin Intelligence, Stablecoin Intelligence",
+  "short_name": "Stablecoin Intelligence",
+  "description": "The living infotainment magazine for the stablecoin economy. Stories, clips, voices, data, and tools.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#000000",
+  "categories": ["finance", "news", "business"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

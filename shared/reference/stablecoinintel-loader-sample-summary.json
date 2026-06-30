@@ -1,0 +1,92 @@
+{
+  "1": {
+    "name": "crypto_fng",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/crypto_fng.json",
+    "size": 3071
+  },
+  "2": {
+    "name": "peg_health_index",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/peg_health_index.json",
+    "size": 13860
+  },
+  "3": {
+    "name": "stablecoin_fng",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/stablecoin_fng.json",
+    "size": 817
+  },
+  "4": {
+    "name": "corridor_stress",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/corridor_stress.json",
+    "size": 2209
+  },
+  "5": {
+    "name": "em_liquidity",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/em_liquidity.json",
+    "size": 1497
+  },
+  "6": {
+    "name": "total_stablecoin_mcap",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/total_stablecoin_mcap.json",
+    "size": 217
+  },
+  "7": {
+    "name": "cg_global",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/cg_global.json",
+    "size": 315
+  },
+  "10": {
+    "name": "defi_tvl",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/defi_tvl.json",
+    "size": 215
+  },
+  "11": {
+    "name": "eth_gas",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/eth_gas.json",
+    "size": 264
+  },
+  "12": {
+    "name": "movers_launches",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/movers_launches.json",
+    "size": 310
+  },
+  "14": {
+    "name": "drama_cards",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/drama_cards.json",
+    "size": 4717
+  },
+  "15": {
+    "name": "reg_feed",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/reg_feed.json",
+    "size": 15650
+  },
+  "16": {
+    "name": "hacks",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/hacks.json",
+    "size": 8492
+  },
+  "17": {
+    "name": "reddit_panic",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/reddit_panic.json",
+    "size": 316
+  },
+  "18": {
+    "name": "issuance_redemption",
+    "ok": true,
+    "file": "/home/user/workspace/stablecoinintel_out/issuance_redemption.json",
+    "size": 4540
+  }
+}

@@ -1,0 +1,31 @@
+# Stablecoin Intelligence
+
+> Stablecoin Intelligence (example.com) is a stablecoin intelligence platform: real-time data on 500+ stablecoins (prices, market cap, 24h volume, peg deviation, chain distribution, regulatory status, issuer profiles), breaking news and original research, an FX/payments company directory, and a knowledge base. Operated by the Sera team. Focused on the real-payments signal in stablecoins, with a non-USD and Southeast-Asia / cross-border corridor lens.
+
+Stablecoin Intelligence is a single-page web app. All data is live from the catalogue. Agents and crawlers are welcome (see robots.txt). Below are the main sections and what each contains.
+
+## Stablecoins (data)
+- [Stablecoin directory](https://example.com/stablecoins): searchable, filterable table of 500+ stablecoins — price, market cap, 24h/7d change, peg deviation, status (active / dormant / deprecated / rwa-otc / institutional), backing type, blockchains, region. Sort by any column. Filter by peg currency, region, chain, backing, status.
+- [Stablecoin detail page](https://example.com/stablecoins/{ticker}): per-coin dossier — live price + 90-day chart, peg deviation, market cap, supply, blockchains + contract addresses, issuer/company, regulatory status, reserve/backing info, social links. Replace {ticker} with a symbol, e.g. /stablecoins/usdc.
+- [Region pages](https://example.com/stablecoins/region/{region}): stablecoins grouped by geography (North America, Asia, Europe, LatAm, Africa, Oceania).
+- [Compare](https://example.com/vs/{ticker1}-{ticker2}): side-by-side comparison of two stablecoins.
+
+## News & research (The Wire)
+- [The Wire / News](https://example.com/news): breaking stablecoin news, regulation, market analysis, product launches. Original editorial.
+- [Article](https://example.com/news/{slug}): full article with markdown body, author, date, category.
+
+## Knowledge base
+- [Knowledge hub](https://example.com/knowledge): glossary, databank guides, and research reports.
+- [Glossary](https://example.com/knowledge/glossary): definitions of stablecoin / payments / FX / blockchain terms.
+- [Databank](https://example.com/knowledge/databank): reference guides on stablecoins, payments, trading, FX, regulation.
+- [Research](https://example.com/knowledge/research): monthly/quarterly research reports.
+
+## Directory
+- [FX & payments directory](https://example.com/fx-directory): companies, issuers, and media in the stablecoin/FX/payments space.
+
+## Reference
+- [Sitemap](https://example.com/sitemap.xml): full list of indexable URLs (coins, articles, glossary, regions).
+- [robots.txt](https://example.com/robots.txt): crawl policy (Googlebot, GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Bingbot all allowed).
+
+## About
+Stablecoin Intelligence is a real-time stablecoin market intelligence platform. Coverage spans the full stablecoin universe with an emphasis on non-USD coins, cross-border payment corridors, and separating real payment volume from on-chain noise. Contact: contact.com · X: .

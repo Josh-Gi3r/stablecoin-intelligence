@@ -1,0 +1,43 @@
+# Stablecoin Intelligence Robots.txt
+# Allow all legitimate crawlers including AI/LLM crawlers and Google News
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+# Google Crawlers
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+User-agent: Googlebot-News
+Allow: /
+Allow: /news/
+Allow: /news
+
+User-agent: Google-Extended
+Allow: /
+
+# AI/LLM Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Anthropic-AI
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# Sitemap
+Sitemap: https://example.com/sitemap.xml

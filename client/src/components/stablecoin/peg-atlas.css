@@ -1,0 +1,149 @@
+/* peg-atlas.css — Stablecoin Intelligence Peg Diversity Atlas. Light brutalist-editorial chrome, dark map.
+   Ported from the design handoff (atlas.css). Classes are prefixed (ah-/amap-/atlas-) to
+   avoid collision with the rest of /stablecoins. */
+.atlas-root{--green:#00D26A;--green-d:#00A656;--green-b:#0BF07A;--ink:#0B0B0C;--mute:#6B7280;--line:#E5E3DE;--paper:#FBFAF7;
+  font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;line-height:1.4}
+/* full-bleed: rail pinned to the left edge, map stretches to the right edge, no centered dead margins */
+.atlas-sec{width:100%;padding:6px 14px}
+
+/* headline */
+.ah-head{min-width:0}
+.ah-kicker{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--green-d);display:flex;align-items:center;gap:7px}
+.ah-clock{font-size:13px}
+.ah-title{font-size:clamp(26px,2.6vw,38px);font-weight:800;letter-spacing:-.025em;margin:8px 0 0;line-height:1.02}
+.ah-g{color:var(--green)}
+.ah-sub{color:var(--mute);font-size:14px;max-width:60ch;margin:8px 0 0;text-wrap:pretty}
+
+/* USD demoted stat */
+.ah-usd{display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:1px;flex:none}
+.ah-usd-n{font-size:clamp(40px,3.6vw,56px);font-weight:800;color:#C7C3BB;line-height:.86;letter-spacing:-.03em}
+.ah-usd-n span{font-size:.5em;font-weight:700;margin-left:1px}
+.ah-usd-l{font-size:12px;font-weight:600;color:#8A867E;margin-top:6px}
+.ah-usd-sub{font-size:11px;color:#A6A29A;font-variant-numeric:tabular-nums;margin-top:1px}
+
+/* cohort leaderboard */
+.ah-rail{border:2px solid #000;box-shadow:4px 4px 0 0 #000;background:#fff;display:flex;flex-direction:column;min-height:0}
+.ah-rail-h{display:flex;justify-content:space-between;align-items:baseline;padding:11px 13px;border-bottom:2px solid #000;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;flex:none}
+.ah-rail-sub{font-weight:700;color:var(--green-d);letter-spacing:.02em;font-family:'IBM Plex Mono',monospace;text-transform:none}
+.ah-rail-list{display:flex;flex-direction:column;overflow-y:auto;flex:1;min-height:0}
+.ah-allrow{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;padding:11px 13px;border:0;border-bottom:2px solid #000;background:#fff;cursor:pointer;font-weight:800;font-size:13px;letter-spacing:.02em;flex:none}
+.ah-allrow b{font-family:'IBM Plex Mono',monospace;color:var(--green-d)}
+.ah-allrow:hover{background:#F6F5F1}
+.ah-allrow.on{background:#000;color:#fff}
+.ah-allrow.on b{color:var(--green-b)}
+.ah-row{display:grid;grid-template-columns:14px 38px 1fr auto;grid-template-areas:'dot ccy name mc' 'bar bar bar bar' 'n n n n';align-items:center;gap:2px 8px;text-align:left;padding:9px 12px;border:0;border-bottom:1px solid var(--line);background:#fff;cursor:pointer;transition:background .12s}
+.ah-row:last-child{border-bottom:0}
+.ah-row:hover{background:#F6F5F1}
+.ah-row.on{background:#F0FBF4;box-shadow:inset 3px 0 0 var(--green)}
+.ah-row-dot{grid-area:dot;width:9px;height:9px;border-radius:50%}
+.ah-row-ccy{grid-area:ccy;font-weight:800;font-size:13px}
+.ah-row-name{grid-area:name;color:var(--mute);font-size:11.5px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ah-row-mc{grid-area:mc;font-weight:800;font-size:13px;font-variant-numeric:tabular-nums}
+.ah-row-bar{grid-area:bar;height:4px;background:#EEEDE8;margin-top:5px;overflow:hidden}
+.ah-row-bar i{display:block;height:100%}
+.ah-row-n{grid-area:n;font-size:10.5px;color:#9A968E;margin-top:3px;font-variant-numeric:tabular-nums}
+
+/* search */
+.ah-search{display:flex;align-items:center;gap:7px;border:2px solid #000;background:#fff;padding:0 9px;height:34px;min-width:180px}
+.ah-search.wide{min-width:240px}
+.ah-search svg{color:#000;flex:none}
+.ah-search input{border:0;outline:0;font:inherit;font-size:13px;background:transparent;width:100%;color:#000}
+.ah-search input::placeholder{color:#A6A29A}
+.ah-search-x{border:0;background:#EEEDE8;color:#555;width:18px;height:18px;cursor:pointer;font-size:10px;flex:none}
+
+/* map card (the only dark panel) */
+.ah-mapcard{border:2px solid #000;box-shadow:4px 4px 0 0 #000;overflow:hidden;display:flex;flex-direction:column;min-width:0;height:100%;background:#06090f}
+.amap-holder{position:relative;flex:1;min-height:0}
+.ah-maphead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 13px;border-bottom:1px solid #1c2533;flex-wrap:wrap}
+.ah-maphead .mt{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#00C853;min-width:0}
+.ah-maphead .ah-search{border-color:#26354b;background:#0c1521;height:32px}
+.ah-maphead .ah-search svg{color:#5f7186}
+.ah-maphead .ah-search input{color:#dfe8f2}
+.ah-maphead .ah-search input::placeholder{color:#56697f}
+.ah-maphead .ah-search-x{background:#1b2740;color:#8aa}
+
+/* map svg surface */
+.amap-wrap{position:relative;width:100%;user-select:none;touch-action:none;background:#06090f}
+.amap-svg{display:block;width:100%;height:100%;cursor:grab}
+.amap-pan{transform-origin:0 0;transform-box:view-box}
+.amap-svg:active{cursor:grabbing}
+.amap-vignette{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 120% at 50% 38%,transparent 55%,rgba(2,4,9,.55) 100%)}
+.apin{cursor:pointer;transform-box:fill-box;transform-origin:center;transition:opacity .2s}
+.apin:hover .aglow{opacity:.9!important}
+.aclust{transform-box:fill-box;transform-origin:center;transition:opacity .2s}
+
+.amap-zoom{position:absolute;right:11px;top:11px;display:flex;flex-direction:column;gap:5px}
+.amap-zoom button{width:28px;height:28px;border:1px solid #2b3647;background:rgba(10,16,26,.8);color:#cfe;font-size:17px;font-weight:600;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.amap-zoom button:hover{border-color:#00E676;color:#00E676}
+
+.amap-tip{position:absolute;pointer-events:none;z-index:9;background:#0b1119;border:1px solid #00E676;padding:9px 11px;min-width:160px;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.amap-tip-h{display:flex;align-items:center;gap:8px;font-weight:800;font-size:14px;color:#fff}
+.amap-tip-h img{width:22px;height:22px;border-radius:50%;background:#fff}
+.amap-tip-n{font-size:11px;color:#9fb0c4;margin-top:3px}
+.amap-tip-r{display:flex;justify-content:space-between;gap:16px;font-size:11px;color:#7d8a9c;margin-top:4px}
+.amap-tip-r b{color:#00E676;font-variant-numeric:tabular-nums}
+
+.ah-legend{position:absolute;left:12px;bottom:12px;display:flex;align-items:center;gap:13px;background:rgba(8,11,17,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid #1c2533;padding:7px 12px;font-size:10.5px;color:#7d8a9c}
+.ah-legend-t{font-weight:700;color:#aab6c6}
+.ah-legend-i{display:flex;align-items:center;gap:5px}
+.ah-legend-i i{display:inline-block;border-radius:50%;background:rgba(0,230,118,.6)}
+.ah-maphint{position:absolute;right:12px;bottom:14px;font-size:10.5px;color:#4a5666}
+
+/* layout: topbar · 2-zone body */
+.ah-topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:32px;margin-bottom:20px}
+.ah-body{display:grid;grid-template-columns:340px minmax(0,1fr);gap:18px;align-items:stretch;margin-bottom:18px}
+.ah-body>*{min-height:0}
+
+/* compact (mobile) — [List|Map] toggle; List = leaderboard, Map = static preview→fullscreen */
+.ah-mcompact{padding:10px 16px 14px}
+.ah-mhint{display:flex;align-items:center;gap:6px;font-size:11px;color:#6B7280;margin-top:8px}
+.ah-mhint .dot{width:8px;height:8px;border-radius:50%;background:#00D26A;flex:none}
+
+/* static inline map: gestures off, so let vertical PAGE scroll pass straight through
+   (touch-action:none would trap the swipe). Interactive map keeps touch-action:none. */
+.amap-wrap.static{touch-action:pan-y;cursor:default}
+.amap-wrap.static .amap-svg{cursor:default}
+
+/* segmented List|Map toggle */
+.ah-mtoggle{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid #000;background:#fff;margin-bottom:11px}
+.ah-mtoggle button{appearance:none;border:0;background:#fff;color:#000;font:inherit;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;padding:9px 0;cursor:pointer;min-height:42px}
+.ah-mtoggle button:first-child{border-right:2px solid #000}
+.ah-mtoggle button.on{background:#000;color:#fff}
+
+/* List mode: let the leaderboard render full height (page scrolls) — no inner scroll trap */
+.ah-mlistwrap .ah-rail{max-height:none}
+.ah-mlistwrap .ah-rail-list{overflow:visible;max-height:none}
+.ah-mlistwrap .ah-row{padding:11px 12px}            /* taller rows = bigger tap targets */
+.ah-mlistwrap .ah-allrow{min-height:46px}
+
+/* Map mode: static preview card with an Explore affordance */
+.ah-mappreview{display:block;width:100%;padding:0;border:2px solid #000;box-shadow:4px 4px 0 0 #000;background:#06090f;position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ah-mappreview .amap-holder{height:100%}
+.ah-explore{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:7px;
+  background:rgba(8,11,17,.82);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid #00E676;color:#9CFFD0;
+  font-weight:800;font-size:12px;letter-spacing:.03em;padding:9px 14px;min-height:38px;pointer-events:none}
+.ah-explore-i{font-size:14px;line-height:1}
+
+/* fullscreen tactile map sheet (mobile) — the map owns the whole viewport, no page to fight */
+.ah-fs{position:fixed;inset:0;z-index:1000;background:#06090f;display:flex;flex-direction:column}
+.ah-fs-top{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-bottom:1px solid #1c2533;flex:none}
+.ah-fs-title{display:flex;align-items:center;gap:7px;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#00C853}
+.ah-fs-x{appearance:none;border:1px solid #2b3647;background:rgba(10,16,26,.8);color:#cfe;width:40px;height:40px;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex:none}
+.ah-fs-x:active{border-color:#00E676;color:#00E676}
+.ah-fs-map{position:relative;flex:1;min-height:0}
+.ah-fs-map .amap-wrap{height:100%}
+.ah-fs-hint{flex:none;padding:11px 14px;text-align:center;font-size:11px;color:#5a6b7e;border-top:1px solid #1c2533}
+.ah-fs-apply{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;
+  appearance:none;border:0;border-top:1px solid #1c2533;background:#0b1119;color:#dfe8f2;font:inherit;
+  padding:14px 16px;min-height:54px;cursor:pointer;font-weight:700;font-size:14px}
+.ah-fs-apply b{color:#00E676;font-weight:800}
+.ah-fs-apply:active{background:#0f1722}
+
+/* stacked fallback for narrow viewports */
+@media(max-width:1024px){
+  .ah-topbar{flex-direction:column;gap:14px}
+  .ah-usd{align-items:flex-start;text-align:left}
+  .ah-body{grid-template-columns:1fr;height:auto!important}
+  .ah-rail{max-height:360px}
+  .amap-holder{height:64vw;max-height:560px}
+}
